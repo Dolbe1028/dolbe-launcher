@@ -1,0 +1,67 @@
+{
+  "release": {
+    "Sequence": 12,
+    "Version": "0.1.7",
+    "Notes": "자동 업데이트 서명 전환 · 기존 게임 파일과 로그인, 디스코드 연동을 유지합니다.",
+    "Mandatory": true,
+    "Server": {
+      "Host": "dolbe.gamehost.kr",
+      "Port": 25565,
+      "SRV": true,
+      "ExternalStatus": true,
+      "Mode": "auto",
+      "Message": "CBT · 정품 Java Edition 계정과 화이트리스트 등록이 필요합니다.",
+      "Minecraft": "26.3",
+      "MicrosoftClientID": "1af61d5d-3716-4414-a223-2efe9dd677f9",
+      "LinkAPI": "https://dolbe-relay.note1028.workers.dev"
+    },
+    "Files": [
+      {
+        "Name": "Client.exe",
+        "SHA256": "052465fa6cf66a93e6d3a7f01d033b9d47e064467449a3b42aa00e63324b9080",
+        "Size": 12025344
+      },
+      {
+        "Name": "loop.mp4",
+        "SHA256": "bbe3e288cda18b3a3913f0e7bd3902a06136df988f027cc943a956e71aa8e3f7",
+        "Size": 16729134
+      },
+      {
+        "Name": "still.png",
+        "SHA256": "599ab1db83c07645796052892a158aae1cca9bd2dab2851d3fdb3aed1fdb224e",
+        "Size": 4608329
+      },
+      {
+        "Name": "mark.png",
+        "SHA256": "5a88e71db10cceb4b056a7974fced22ba79cb636011084058b5e05531c1ebe6b",
+        "Size": 1870070
+      },
+      {
+        "Name": "news.json",
+        "SHA256": "08a3b47b90f17dfe41d0d499049ab277e27f78f7988a0cc170c42a6d60aabd5e",
+        "Size": 304
+      }
+    ]
+  },
+  "chunks": {
+    "Client.exe": [
+      "95536c5b6fa17b749ac96e51ba452fdf65a8dae4",
+      "ab46e968d20f6df195d9de215bdbdada78253d6b",
+      "b10853e87cd71d2a917bfd77d7dbaf6fb565ff25",
+      "08b226a55233246073a6d475a5120a97dc46b4e7",
+      "a1d2302b2ffc43790ae04fee64829e1c7066d980",
+      "ba47198acc7d28f40905d20c1a1300f9c485051b",
+      "c026b286685905840d8b66bda8b645080226a5de",
+      "482823314b8765c1ab1a4f4ac20ff66b2aa540e7",
+      "8fe9c5839058ccdba29105cbb1303bd6725c83e1",
+      "fc17fdb38b55b2a697f104f663ab311b1e189131",
+      "6efbdebf09259de36d14aaa3a04073724bcaaeb7",
+      "1808b5a79c3aa9b933ea336f6dcc3c04b16501dc",
+      "9817a7998ef7ea4fbf391e0819f866de6c816164",
+      "689a65b79bd920e32dae659e701c476936f658b7"
+    ],
+    "news.json": [
+      "4c7df7bccb60066e0bc36b86855e409dab76d892"
+    ]
+  }
+}
