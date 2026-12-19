@@ -1,0 +1,139 @@
+name: DOLBE Launcher Release
+on:
+  push:
+    branches: [main]
+    paths: ['.dolbe/release.json']
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: dolbe-signed-launcher
+  cancel-in-progress: false
+jobs:
+  publish-signed:
+    if: >-
+      github.repository == 'Dolbe1028/dolbe-launcher' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'deploy(launcher) ')))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - name: Check signed bundle and publish six verified assets
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_PROMPT_DISABLED: '1'
+        run: |
+          set -euo pipefail
+          node <<'NODE'
+          // Only signed public assets. Never run the submitted client or accept a private key.
+          // Request: {publicKey: base64(raw public bytes), feed: base64(exact signed feed.json),
+          //           blobs: {"Client.exe": [git_blob_sha,...], "news.json": [git_blob_sha,...]}}
+          // Missing unchanged assets are copied from the verified preceding release.
+          const assert=require('node:assert/strict');
+          const crypto=require('node:crypto'), fs=require('node:fs'), os=require('node:os'), path=require('node:path');
+          const {execFileSync}=require('node:child_process');
+          const repo='Dolbe1028/dolbe-launcher', commit=process.env.GITHUB_SHA;
+          const root='repos/'+repo;
+          const baseline='ac247442bd5d4ee7f10351a01848085c824b22b995956190f4c76348bda8f6ca';
+          const files=['Client.exe','news.json','mark.png','still.png','loop.mp4'];
+          const gh=(...args)=>execFileSync('gh',args,{maxBuffer:80*1024*1024,stdio:['ignore','pipe','inherit']});
+          const api=(endpoint,...args)=>JSON.parse(gh('api',root+endpoint,...args));
+          const asJSON=b=>JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(b));
+          const digest=b=>crypto.createHash('sha256').update(b).digest('hex');
+          const ok=(cond,why)=>{if(!cond)throw Error(why)};
+          function decode(s,limit){
+           ok(typeof s==='string'&&s.length>0&&s.length<=2*limit,'invalid base64 size');
+           const b=Buffer.from(s,'base64');
+           ok(b.length<=limit&&b.toString('base64')===s,'invalid base64');return b;
+          }
+          function readFeed(bytes,pub) {
+           const x=asJSON(bytes);
+           const body=decode(x.Body,131072),signature=decode(x.Signature,64);
+           ok(signature.length===64&&crypto.verify(null,body,pub,signature),'invalid signed feed');
+           const release=asJSON(body);
+           ok(Number.isSafeInteger(release.Sequence)&&release.Sequence>0&&release.Sequence<=999999999,'invalid sequence');
+           ok(typeof release.Version==='string'&&/^\d{1,5}\.\d{1,5}\.\d{1,5}$/.test(release.Version),'invalid version');
+           ok(typeof release.Mandatory==='boolean'&&typeof release.Notes==='string'&&release.Notes.length<=16000,'invalid notes');
+           assert.deepEqual(release.Files.map(f=>f.Name).sort(),[...files].sort());
+           for(const f of release.Files)ok(Number.isSafeInteger(f.Size)&&f.Size>0&&f.Size<=67108864&&/^[0-9a-f]{64}$/.test(f.SHA256),'invalid file');
+           return release;
+          }
+          function getAsset(rel,name){
+           const a=rel.assets.find(x=>x.name===name);
+           ok(a&&a.state==='uploaded'&&Number.isSafeInteger(a.id)&&a.size>0&&a.size<=67108864,'asset unavailable');
+           const b=gh('api',root+'/releases/assets/'+a.id,'-H','Accept: application/octet-stream');
+           ok(a.size===b.length&&a.digest==='sha256:'+digest(b),'asset changed');return b;
+          }
+          function matches(rel,tag,all,draft){
+           ok(rel.tag_name===tag&&rel.target_commitish===commit&&!rel.prerelease&&rel.draft===draft,'unexpected release');
+           assert.deepEqual(rel.assets.map(a=>a.name).sort(),Object.keys(all).sort());
+           for(const a of rel.assets)ok(a.state==='uploaded'&&a.size===all[a.name].length&&a.digest==='sha256:'+digest(all[a.name]),'uploaded digest mismatch');
+          }
+          function publish(dir){
+           ok(process.env.GITHUB_REPOSITORY===repo&&process.env.GITHUB_REF==='refs/heads/main'&&/^[a-f0-9]{40}$/.test(commit),'unexpected repository');
+           const atHead=()=>ok(api('/git/ref/heads/main').object.sha===commit,'main has moved');
+           atHead();
+           const req=asJSON(gh('api',root+'/contents/.dolbe/release.json?ref='+commit,'-H','Accept: application/vnd.github.raw+json'));
+           assert.deepEqual(Object.keys(req).sort(),['blobs','feed','publicKey']);
+           ok(Object.keys(req.blobs).every(n=>files.includes(n)),'unknown asset');
+           const rawKey=decode(req.publicKey,32);ok(rawKey.length===32,'expected public key');
+           const key=crypto.createPublicKey({key:{kty:'OKP',crv:'Ed25519',x:rawKey.toString('base64url')},format:'jwk'});
+           const current=api('/releases/latest');
+           const anchor=current.tag_name==='r11'?current:api('/releases/tags/r11');
+           const priorBytes=getAsset(anchor,'feed.json');
+           ok(!anchor.draft&&!anchor.prerelease&&digest(priorBytes)===baseline,'r11 release anchor mismatch');
+           const base=readFeed(priorBytes,key);
+           ok(base.Sequence===11&&base.Version==='0.1.6','wrong base');
+           const old=current.tag_name==='r11'?base:readFeed(getAsset(current,'feed.json'),key);
+           ok(current.tag_name==='r'+old.Sequence&&!current.draft&&!current.prerelease&&old.Sequence>=11,'wrong latest');
+           const feed=decode(req.feed,131072),next=readFeed(feed,key),tag='r'+next.Sequence;
+           assert.deepEqual(next.Server,old.Server);assert.deepEqual(old.Server,base.Server);
+           ok(next.Sequence===old.Sequence+1,'expected next sequence');
+           const data={'feed.json':feed};
+           for(const f of next.Files){
+             const ids=req.blobs[f.Name];
+             if(ids===undefined){
+               ok(old.Files.some(o=>o.Name===f.Name&&o.SHA256===f.SHA256&&o.Size===f.Size),'missing changed asset');
+               data[f.Name]=getAsset(current,f.Name);
+             }else{
+               ok(Array.isArray(ids)&&ids.length>0&&ids.length<=128,'bad chunk list');
+               const chunks=[];let total=0;
+               for(const id of ids){
+                 ok(typeof id==='string'&&/^[0-9a-f]{40}$/.test(id),'invalid blob');
+                 const b=gh('api',root+'/git/blobs/'+id,'-H','Accept: application/vnd.github.raw+json');
+                 total+=b.length;ok(b.length>0&&total<=f.Size,'oversized asset');chunks.push(b);
+               }
+               data[f.Name]=Buffer.concat(chunks);
+             }
+             ok(data[f.Name].length===f.Size&&digest(data[f.Name])===f.SHA256,'signed file mismatch');
+           }
+           const names=Object.keys(data);
+           for(const n of names)fs.writeFileSync(path.join(dir,n),data[n],{flag:'wx'});
+           const title='돌비의 놀이터 v'+next.Version+' · '+tag;
+           const notes='## DOLBE’S PLAYGROUND · '+tag+'\n\n'+next.Notes;
+           const latest=()=>ok(api('/releases/latest').id===current.id,'latest changed');
+           const noTag=()=>ok(!api('/git/matching-refs/tags/'+tag).some(x=>x.ref==='refs/tags/'+tag),'tag exists');
+           const drafts=()=>api('/releases?per_page=100').filter(x=>x.tag_name===tag);
+           atHead();latest();noTag();
+           let rows=drafts();
+           if(rows.length===0){
+             gh('release','create',tag,'--repo',repo,'--target',commit,'--draft','--title',title,'--notes',notes,...names.map(n=>path.join(dir,n)));
+             rows=drafts();
+           }
+           ok(rows.length===1&&Number.isSafeInteger(rows[0].id),'expected exactly one draft');
+           const url='/releases/'+rows[0].id, draft=api(url);
+           matches(draft,tag,data,true);
+           ok(draft.name===title&&draft.body.replaceAll('\r\n','\n').trim()===notes.trim(),'draft metadata changed');
+           atHead();latest();noTag();
+           const published=api(url,'--method','PATCH','-F','draft=false','-f','make_latest=true');
+           matches(published,tag,data,false);
+           const live=api('/releases/latest');matches(live,tag,data,false);
+           ok(live.id===published.id&&live.id===draft.id,'Latest needs inspection');
+           console.log('Published and verified '+tag+' with six public assets.');
+          }
+          const dir=fs.mkdtempSync(path.join(os.tmpdir(),'dolbe-public-'));
+          try {publish(dir)}finally{fs.rmSync(dir,{recursive:true,force:true})}
+          NODE
