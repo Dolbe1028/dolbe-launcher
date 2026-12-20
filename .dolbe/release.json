@@ -1,10 +1,11 @@
 {
   "release": {
-    "Sequence": 12,
-    "Version": "0.1.7",
-    "Notes": "자동 업데이트 서명 전환 · 기존 게임 파일과 로그인, 디스코드 연동을 유지합니다.",
-    "Mandatory": true,
+    "Sequence": 13,
+    "Version": "0.1.8",
+    "Notes": "처음 접속할 때 Microsoft 로그인과 게임 파일 준비를 마친 뒤 디스코드 연결 코드를 입력하도록 안내합니다. 기존 연동 계정은 바로 게임을 시작할 수 있습니다.",
+    "Mandatory": false,
     "Server": {
+      "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
       "Host": "dolbe.gamehost.kr",
       "Port": 25565,
       "SRV": true,
@@ -12,14 +13,13 @@
       "Mode": "auto",
       "Message": "CBT · 정품 Java Edition 계정과 화이트리스트 등록이 필요합니다.",
       "Minecraft": "26.3",
-      "MicrosoftClientID": "1af61d5d-3716-4414-a223-2efe9dd677f9",
-      "LinkAPI": "https://dolbe-relay.note1028.workers.dev"
+      "MicrosoftClientID": "1af61d5d-3716-4414-a223-2efe9dd677f9"
     },
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "052465fa6cf66a93e6d3a7f01d033b9d47e064467449a3b42aa00e63324b9080",
-        "Size": 12025344
+        "SHA256": "2f6cc8ef8603b66d7c7b94bcd0f5c50102ccc4a47c4975643662215f15d49af7",
+        "Size": 12027392
       },
       {
         "Name": "loop.mp4",
@@ -38,30 +38,30 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "08a3b47b90f17dfe41d0d499049ab277e27f78f7988a0cc170c42a6d60aabd5e",
-        "Size": 304
+        "SHA256": "c623c76bd080aec5c0525dfa0e0065d0682dc07409982b64342f6e81ec815e49",
+        "Size": 321
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "95536c5b6fa17b749ac96e51ba452fdf65a8dae4",
-      "ab46e968d20f6df195d9de215bdbdada78253d6b",
-      "b10853e87cd71d2a917bfd77d7dbaf6fb565ff25",
-      "08b226a55233246073a6d475a5120a97dc46b4e7",
-      "a1d2302b2ffc43790ae04fee64829e1c7066d980",
-      "ba47198acc7d28f40905d20c1a1300f9c485051b",
-      "c026b286685905840d8b66bda8b645080226a5de",
-      "482823314b8765c1ab1a4f4ac20ff66b2aa540e7",
-      "8fe9c5839058ccdba29105cbb1303bd6725c83e1",
-      "fc17fdb38b55b2a697f104f663ab311b1e189131",
-      "6efbdebf09259de36d14aaa3a04073724bcaaeb7",
-      "1808b5a79c3aa9b933ea336f6dcc3c04b16501dc",
-      "9817a7998ef7ea4fbf391e0819f866de6c816164",
-      "689a65b79bd920e32dae659e701c476936f658b7"
+      "dc9e5ccfd6bf6d1cfefd9665857bef96de461cee",
+      "b1eef3f5dedcc8b6b9cd2d40893484e97309fcc6",
+      "492c7a92c2f7b022239b260f9ce263d3c31eabfb",
+      "75e67a6046b729a2370490e07080ace5fad6bcdc",
+      "c5af50534cf9d945e78bf04926976211ab667d8b",
+      "cd541185c2b7fda7bef2d02e20bb3b3ad4db6dcb",
+      "1e66ce1951d472b941aa4ec590bd7d7fec6a4b5e",
+      "83a0985983e8451a877edc6c7bc1062cae0b7834",
+      "3b364927621f385d45596d3ffbe816eb44b6a072",
+      "15b8592e7bf7230c975c3b147267837e8ea0336a",
+      "47bbaa1ed0bfd1adceaafee0df1ca6e694091e52",
+      "f08ddac2e702a84dafd1d66878bfb15558d418a0",
+      "bf0b958aebf8bfe43f971d3ea46408943f7a667c",
+      "e29d9ac9e19bc2453420335e13d169345ae7ef0b"
     ],
     "news.json": [
-      "4c7df7bccb60066e0bc36b86855e409dab76d892"
+      "f1b98df6aadb629640ed3de1d144fc522048bc5c"
     ]
   }
 }
