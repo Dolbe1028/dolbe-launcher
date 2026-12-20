@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 14,
-    "Version": "0.1.9",
-    "Notes": "기존 홈 배치를 유지하고 계정·연동·설정을 왼쪽 패널로 정리했습니다. 서버 상태와 게임 준비 단계를 더 쉽게 확인하고, 오류가 발생하면 해결 방법과 문의용 진단 정보를 볼 수 있습니다.",
+    "Sequence": 15,
+    "Version": "0.1.10",
+    "Notes": "계정 관리에서 디스코드 연동 상태를 바로 확인할 수 있습니다. 이미 연동한 계정은 코드 입력 없이 게임을 시작할 수 있고, 미연동과 확인 지연을 구분해 안내합니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "262532be86d4373806dde3d16733cbed343b4a248cbb472453242d3340e6957e",
-        "Size": 12149248
+        "SHA256": "e5c854c53593c1d1916d4dec6ddf53c37a79c4d5300f06a761244ae9066aa007",
+        "Size": 12175872
       },
       {
         "Name": "loop.mp4",
@@ -38,30 +38,30 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "ef753ce5e4e04650616fe53711194d1ae83af29a989d2109547de3c8920fdc82",
-        "Size": 334
+        "SHA256": "0e4741ffd90c062f3852c6de98f7192decf81474759a0a1ecd2728380bdea92c",
+        "Size": 282
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "a5d38d442aade372bbe1fc1b32b87f2c8db73e94",
-      "b2a33d0f3f5911ce72bcdff81f5074460dd42a9f",
-      "4e38d50acdfe98e48116ed6e01fb2642a92dffa3",
-      "0530e119335f49df014296b5c1eb852104a496f7",
-      "7bfc5aa64a4dd88d1ed1fe856015bbba31696664",
-      "845470bd36182eaf08990cdf610ce65c98a5441e",
-      "4c189c8058ad0d0ba2bc1a2b4ed5a8a7966b34ce",
-      "7245df517da317c8b7085d00974abba8f7fa9a11",
-      "815808b886f9928047855ebd51ee8de70abadc23",
-      "4941696e86a4266661af34673a95c412f9162aea",
-      "513eb5f40e064c9d19ef8f39e1955a6971a0e402",
-      "cc08e1a6619ed31ab2172b407d233ea7074645af",
-      "59723e2733c0bb414f9b250be4be00d1d1f1c674",
-      "714aeaf18a330406ccbee99ae55aae496139d1e3"
+      "0da333beeae1284c207d928d335967aa00bb3a15",
+      "2aae3a96014d1c4cb3b60e5b4dde4cc938a97b72",
+      "ac7970dea15c6d26ae5ade382d00f7078ee9e547",
+      "b225ba86b56c49c89bef4049ccd3b5f4409eae6e",
+      "4341ad5c76861e61ae6b491c3bc8710764a46946",
+      "71dd3fef9c4844d07789c1f1714a70fadff24bb0",
+      "2a8a31982b564f02691eef0b282f27409ae7b1a3",
+      "0ecd73930e577a8b656d3a9634ba4da4b02fe6ad",
+      "7b059a090d43d18c30296fa4ed601b5a6c067d78",
+      "7a7fa903e77ebb9377aa85137c5338aca70b16ee",
+      "23c435035cb314c439e7809958cfc21f9ca0ad35",
+      "4a02c58da3ba5619d7d512ba3c7942098a6a61ad",
+      "699b396fbe6f0cef917bd84827711cb822718206",
+      "3f68a82e7355c129b2aec2e17810ee8341f88b4f"
     ],
     "news.json": [
-      "a3b5e573fa29900813e38d2bd91dd5a82c8924e9"
+      "632fc72c43e6a414c70a8deae7bc95296071385f"
     ]
   }
 }
