@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 16,
-    "Version": "0.1.11",
-    "Notes": "광장 NPC 하단 대화창과 자동 리소스 팩 적용. 초상화, NoMod 셰이더, Simple Foliage를 기본으로 켜며 개인 설정을 유지합니다.",
+    "Sequence": 17,
+    "Version": "0.1.12",
+    "Notes": "채팅창에서 왼쪽 또는 오른쪽 Ctrl로 한영을 전환합니다. 기본 두벌식 입력, 한/EN 표시, 기존 광장 대화 및 리소스 팩 유지.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "9f77236f58c32eda1d3214c5999b9af5041203db55967acdd6b675780b71e4eb",
-        "Size": 12507648
+        "SHA256": "73c30e15eee8b6cbe51c4408bac4b26f78606a1428689de41a9f8a7126688122",
+        "Size": 12517888
       },
       {
         "Name": "loop.mp4",
@@ -38,31 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "8bc27b514f72b57efefa61d491bf56bb448648e50d7dbfb4e5d08767c63b1bfe",
-        "Size": 293
+        "SHA256": "7117a2bf80855013c2dc6f28160a58037ff6a4530e6e780089c2929d01de6f4a",
+        "Size": 286
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "de01a8d70c934972e76b1bbdcf80b0b5596845c1",
-      "a22d1c7fc077acd534e6b6d6711f8fc4bd05695a",
-      "e9379d4f9ddbbb0f8caf85482d45249ae6d16741",
-      "4e0b78c1654ef1570dc619cd59ccaf1e48fb0bf6",
-      "96aef878c61d4a6f89298293d4e69b518819733c",
-      "31d93ba077f4fdfa44d6a466dcf690787c62a196",
-      "c9462c59b70258bf61e105ab55846c14b0775ead",
-      "e0636304cacda46b23cba139b7d6e5e5f4aac68e",
-      "dd0e2fed4ed9df562da156eeb13d78ce2d919835",
-      "b9a2d0a2a50f3734fa5beab11195ed1dd7625921",
-      "be1368c8a9c5fc1da2c355d0d0d0887d42959bc2",
-      "4cdddb4a248cf43f455e70414e3fb5d555b7c29b",
-      "2fdeb9f03025d73d045191383d3fa8fb24c9cf2d",
-      "330fad40d8dde6ffd85b87c3029ce050c2f84c15",
-      "53fc582c97c7d322f086e9d4a339c4f7835f7c30"
+      "e3a7b2e9a247a28647e2ea6c6251a438ac633067",
+      "4a351d74b6a686f02f4e04e23eacd716ddc7f48c",
+      "44ad18aaa90ce3fe246de927fcd1b25ccb197044",
+      "61b8815023ab23e764dc7429235ada9e328bfe96",
+      "295112bded173c9c76c50a10634279e2b1ce2463",
+      "a02d58c3885d46ef3099d9ce5b0b8ad9176be0fa",
+      "7a4cbec39175e3acf5cc73115e337740e674c804",
+      "45bf8632ed6e4665594faa7daaa1d4d844daa369",
+      "72d4fa648758a0974b4404dded9f35b121c6f9cc",
+      "ca0505ac1fe33cb74f5f139a251d5076fd1c6d52",
+      "7b4256b705ad2ff20d8e7d8f51d342a9167c7c38",
+      "5bb7e00be27d3abe0f2796cd86aa0d9a1e8f04c4",
+      "1a34144006eff1acc0374fcbce89658bd11c2e0e",
+      "a5395bf9e419e3cdf7805dd5b212288db0fde755",
+      "c9953044d2d84ab1c4b327bf48c3318b1c06a19b"
     ],
     "news.json": [
-      "a0c1e26cec37d3971433f53c4e76f39883109dea"
+      "e52df26a7ac96a3417e870667a021c14b078394a"
     ]
   }
 }
