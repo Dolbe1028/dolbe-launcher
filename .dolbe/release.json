@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 18,
-    "Version": "0.1.13",
-    "Notes": "Pastelcraft 26.3과 돌비의 놀이터 피크닉 셰이더. NPC와 블록 주위에 검은 번짐을 만들던 효과 제거. 한글 입력과 하단 대화창 유지.",
+    "Sequence": 19,
+    "Version": "0.1.14",
+    "Notes": "NPC 대화에서 15초 등 시간 전체를 같은 색으로 강조하고 전투 제한과 복귀 시간을 구분했습니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,7 +18,7 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "df75215f0a09852b56f3b2997165f17403068d4c3f989ccf34296a3ca6091fab",
+        "SHA256": "ed17aa9c7f54fe296536364fcd9e5dd59ef2b2ffdd4e6db426c0329db22b9525",
         "Size": 12498944
       },
       {
@@ -38,31 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "19a2f47a1bd466264987a17381ba801b5d98198ec302c76fe33b6b113275d9b8",
-        "Size": 324
+        "SHA256": "3a3d64f56fb670950bb30001a01cfd4d5439c1174898c2d7dbb6a5afd2b23e14",
+        "Size": 269
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "a3a0d27e3da6c67c9ec2c824dcc98128bd9185ed",
-      "e99b831770d2914f52a37a3699458aab1d3827ed",
-      "02d2455054bb1d6c38d378584f2f47d35a5a090f",
-      "172d321eb23372e2ae9208a02bfb9432736b5de9",
-      "d4b4d90d9fa44881748717f6b5b6bc3b9ba08f1a",
-      "5dadd26addb61037955a59e5ca8db623cb9f88cb",
-      "dfd714f8c62a1e368fb8bfba102ec2d54e804c11",
-      "459f3e71dd1b3a0ed8300b4d6da48151a64e3f6f",
-      "4f40de8c07699523bdaa9609b375eb2e6c63b0ac",
-      "ca16a87263727be645a3253dd164f943bcc3f740",
-      "b3997329b8f45ae0faf5753ff43cc2b20448c54c",
-      "f829e68c78d5dc97cdc7d192ac189c90fc0667c3",
-      "c580a79dff4313d5fa7fffaebf94b82c3147581d",
-      "f1839c6b3658176fab296ddd455c6aa1e0c99003",
-      "e972ad4f9791b2908cec7824de90475ffcc146d9"
+      "76a8a85d0c1bc1650ffc8e6ac8afe06d4d3c994b",
+      "49d34d106ee9ee02d087c5a972d26a63bf3053ba",
+      "88fb7de61677f2f4d2c2de3ea4f6c3f98f01e24a",
+      "92cb680755751e76e72f2915439a97f0dfbcd7cb",
+      "e6fcdf45f96c65bf174074a03f35e8503f96d7b7",
+      "fa8e5d1ec6458446468f8bdc26aefa3fb323f128",
+      "94e3ad77464554a803d65f2fab0194cf103f0423",
+      "f417c6714a588f32d8289c89e8131cd77d0fd722",
+      "c673e8defb7a21eaaabd4b9daf3af8617c4cd83f",
+      "73f09ee11ac537635d201948a8ddcb08da8fe65d",
+      "d427ddd3e1eaacf6d1fdb5015ef653c9d8d62ec4",
+      "38cafbb41d7df2789df082da9fc90a169c29aa6a",
+      "deba0dc66466f22675b97e950e9856ae493baf1e",
+      "8f5add1ff7833efa44fb63607237b56db98ccb34",
+      "2631665011801cf6e716df43233b244df41643b6"
     ],
     "news.json": [
-      "50c3b734ac8fafd76f51977f16a6721c833a534a"
+      "cd0a793d510b8091b086ee6209a5f14f7ddbe046"
     ]
   }
 }
