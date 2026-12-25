@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 17,
-    "Version": "0.1.12",
-    "Notes": "채팅창에서 왼쪽 또는 오른쪽 Ctrl로 한영을 전환합니다. 기본 두벌식 입력, 한/EN 표시, 기존 광장 대화 및 리소스 팩 유지.",
+    "Sequence": 18,
+    "Version": "0.1.13",
+    "Notes": "Pastelcraft 26.3과 돌비의 놀이터 피크닉 셰이더. NPC와 블록 주위에 검은 번짐을 만들던 효과 제거. 한글 입력과 하단 대화창 유지.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "73c30e15eee8b6cbe51c4408bac4b26f78606a1428689de41a9f8a7126688122",
-        "Size": 12517888
+        "SHA256": "df75215f0a09852b56f3b2997165f17403068d4c3f989ccf34296a3ca6091fab",
+        "Size": 12498944
       },
       {
         "Name": "loop.mp4",
@@ -38,31 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "7117a2bf80855013c2dc6f28160a58037ff6a4530e6e780089c2929d01de6f4a",
-        "Size": 286
+        "SHA256": "19a2f47a1bd466264987a17381ba801b5d98198ec302c76fe33b6b113275d9b8",
+        "Size": 324
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "e3a7b2e9a247a28647e2ea6c6251a438ac633067",
-      "4a351d74b6a686f02f4e04e23eacd716ddc7f48c",
-      "44ad18aaa90ce3fe246de927fcd1b25ccb197044",
-      "61b8815023ab23e764dc7429235ada9e328bfe96",
-      "295112bded173c9c76c50a10634279e2b1ce2463",
-      "a02d58c3885d46ef3099d9ce5b0b8ad9176be0fa",
-      "7a4cbec39175e3acf5cc73115e337740e674c804",
-      "45bf8632ed6e4665594faa7daaa1d4d844daa369",
-      "72d4fa648758a0974b4404dded9f35b121c6f9cc",
-      "ca0505ac1fe33cb74f5f139a251d5076fd1c6d52",
-      "7b4256b705ad2ff20d8e7d8f51d342a9167c7c38",
-      "5bb7e00be27d3abe0f2796cd86aa0d9a1e8f04c4",
-      "1a34144006eff1acc0374fcbce89658bd11c2e0e",
-      "a5395bf9e419e3cdf7805dd5b212288db0fde755",
-      "c9953044d2d84ab1c4b327bf48c3318b1c06a19b"
+      "a3a0d27e3da6c67c9ec2c824dcc98128bd9185ed",
+      "e99b831770d2914f52a37a3699458aab1d3827ed",
+      "02d2455054bb1d6c38d378584f2f47d35a5a090f",
+      "172d321eb23372e2ae9208a02bfb9432736b5de9",
+      "d4b4d90d9fa44881748717f6b5b6bc3b9ba08f1a",
+      "5dadd26addb61037955a59e5ca8db623cb9f88cb",
+      "dfd714f8c62a1e368fb8bfba102ec2d54e804c11",
+      "459f3e71dd1b3a0ed8300b4d6da48151a64e3f6f",
+      "4f40de8c07699523bdaa9609b375eb2e6c63b0ac",
+      "ca16a87263727be645a3253dd164f943bcc3f740",
+      "b3997329b8f45ae0faf5753ff43cc2b20448c54c",
+      "f829e68c78d5dc97cdc7d192ac189c90fc0667c3",
+      "c580a79dff4313d5fa7fffaebf94b82c3147581d",
+      "f1839c6b3658176fab296ddd455c6aa1e0c99003",
+      "e972ad4f9791b2908cec7824de90475ffcc146d9"
     ],
     "news.json": [
-      "e52df26a7ac96a3417e870667a021c14b078394a"
+      "50c3b734ac8fafd76f51977f16a6721c833a534a"
     ]
   }
 }
