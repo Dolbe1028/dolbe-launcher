@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 15,
-    "Version": "0.1.10",
-    "Notes": "계정 관리에서 디스코드 연동 상태를 바로 확인할 수 있습니다. 이미 연동한 계정은 코드 입력 없이 게임을 시작할 수 있고, 미연동과 확인 지연을 구분해 안내합니다.",
+    "Sequence": 16,
+    "Version": "0.1.11",
+    "Notes": "광장 NPC 하단 대화창과 자동 리소스 팩 적용. 초상화, NoMod 셰이더, Simple Foliage를 기본으로 켜며 개인 설정을 유지합니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "e5c854c53593c1d1916d4dec6ddf53c37a79c4d5300f06a761244ae9066aa007",
-        "Size": 12175872
+        "SHA256": "9f77236f58c32eda1d3214c5999b9af5041203db55967acdd6b675780b71e4eb",
+        "Size": 12507648
       },
       {
         "Name": "loop.mp4",
@@ -38,30 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "0e4741ffd90c062f3852c6de98f7192decf81474759a0a1ecd2728380bdea92c",
-        "Size": 282
+        "SHA256": "8bc27b514f72b57efefa61d491bf56bb448648e50d7dbfb4e5d08767c63b1bfe",
+        "Size": 293
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "0da333beeae1284c207d928d335967aa00bb3a15",
-      "2aae3a96014d1c4cb3b60e5b4dde4cc938a97b72",
-      "ac7970dea15c6d26ae5ade382d00f7078ee9e547",
-      "b225ba86b56c49c89bef4049ccd3b5f4409eae6e",
-      "4341ad5c76861e61ae6b491c3bc8710764a46946",
-      "71dd3fef9c4844d07789c1f1714a70fadff24bb0",
-      "2a8a31982b564f02691eef0b282f27409ae7b1a3",
-      "0ecd73930e577a8b656d3a9634ba4da4b02fe6ad",
-      "7b059a090d43d18c30296fa4ed601b5a6c067d78",
-      "7a7fa903e77ebb9377aa85137c5338aca70b16ee",
-      "23c435035cb314c439e7809958cfc21f9ca0ad35",
-      "4a02c58da3ba5619d7d512ba3c7942098a6a61ad",
-      "699b396fbe6f0cef917bd84827711cb822718206",
-      "3f68a82e7355c129b2aec2e17810ee8341f88b4f"
+      "de01a8d70c934972e76b1bbdcf80b0b5596845c1",
+      "a22d1c7fc077acd534e6b6d6711f8fc4bd05695a",
+      "e9379d4f9ddbbb0f8caf85482d45249ae6d16741",
+      "4e0b78c1654ef1570dc619cd59ccaf1e48fb0bf6",
+      "96aef878c61d4a6f89298293d4e69b518819733c",
+      "31d93ba077f4fdfa44d6a466dcf690787c62a196",
+      "c9462c59b70258bf61e105ab55846c14b0775ead",
+      "e0636304cacda46b23cba139b7d6e5e5f4aac68e",
+      "dd0e2fed4ed9df562da156eeb13d78ce2d919835",
+      "b9a2d0a2a50f3734fa5beab11195ed1dd7625921",
+      "be1368c8a9c5fc1da2c355d0d0d0887d42959bc2",
+      "4cdddb4a248cf43f455e70414e3fb5d555b7c29b",
+      "2fdeb9f03025d73d045191383d3fa8fb24c9cf2d",
+      "330fad40d8dde6ffd85b87c3029ce050c2f84c15",
+      "53fc582c97c7d322f086e9d4a339c4f7835f7c30"
     ],
     "news.json": [
-      "632fc72c43e6a414c70a8deae7bc95296071385f"
+      "a0c1e26cec37d3971433f53c4e76f39883109dea"
     ]
   }
 }
