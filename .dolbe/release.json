@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 24,
-    "Version": "0.1.19",
-    "Notes": "오른쪽 위 원형 미니맵과 놀이터 광장 표식, V 키 4배 줌, 한/영 키 전환을 추가했습니다. 광장 이웃 5명과 짧은 대화를 나눌 수 있습니다.",
+    "Sequence": 25,
+    "Version": "0.1.20",
+    "Notes": "미니맵 선명도 개선과 6단계 확대·축소를 적용했습니다. + 또는 =로 확대, -로 축소, 0으로 기본 배율을 복원합니다. 광장 꼬마와 할아버지, 주민과 상인 등 13명의 3D 모델을 새로 만들었습니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "401fe2c34ccde9ed5a089916459d58250a30a5e9e9adadef47cfdd4644937037",
-        "Size": 12540928
+        "SHA256": "5ff7c62adad00c237e26efd1ade684bd65dd60f103ee4356aa1d404fbd181cd9",
+        "Size": 12572672
       },
       {
         "Name": "loop.mp4",
@@ -38,31 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "413dc752e96c5aaa4b4a4e5edf45c362225a90cce23a67b97540bc5e70ee36b5",
-        "Size": 327
+        "SHA256": "7e3904253c71cf041cc03a82110b574fc178eae8022cd9ffb1f8ece24e9b5b63",
+        "Size": 300
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "309706293754815b989c9b8792535d67b27bb8cc",
-      "03e66464baca1af7d14d33aff125ff112211d2b9",
-      "a31be65a162327b52301570d9db60074182f3c94",
-      "8d8ae3ac1cfd0dec9a286268e9bd625d5901f885",
-      "5a54cb298c2bb0736efd79f98e3f10a77b8d6d7e",
-      "e1b293511669b51a8a2f3c949aae9df9d3a49371",
-      "dc0b28f37d95603a76dadf63259b436adacd39b1",
-      "dd6b6913c38eb7021dca9ec390a501bfb0347618",
-      "862bbfa127285fed8c53a1f380e9a87b32cf0f3d",
-      "11e4e777a30000a1e2cfdb3812fdaafd55897993",
-      "f1e0e2af6e8fbd2278bc7d75cfffec04d1cb9b3f",
-      "b6bb65d714ffbc5e952b0a4abe9443dc45789c24",
-      "4b6091e4ad7500346128c2efc29cf81bb5afe26e",
-      "540e981e3e536e1fadbf593171a9e29b121790a5",
-      "b54b20c6a13e5d12e2c7a8b06158ba675fa3485f"
+      "c4ce15e6f6da9cb9dd526b01e8299b9c64bcf869",
+      "d883ca508ec5bfd13dd4d3875b3fcafc000d99d4",
+      "b98cec9e3505b1aa278db3333f18c5134d12891f",
+      "6c515754f6e24bb46025212bb71a640ebd5f6617",
+      "79627b6953747fa95633ce15542d11741d86df43",
+      "c1c9178f1164879c7b71dc5057a450ad066aa2be",
+      "a37ae40501429e0cd02396dbe15fdd7bd44c8bf9",
+      "6fdae075e0fb0f3d772c5f6aebbc3aeb131bab0f",
+      "298dcfce1cbad6cee15a0a338ceea2cb9ef06caf",
+      "b290799da84ceb823f4850dfafd0d2fc699a3973",
+      "3d2ab1c9ebe74af39c03f124acd8b83ad98dc311",
+      "7b01e8824a8743ec233215836a9e5ba81727bbff",
+      "f83a3978fcd9a9f0204fd531ad17181e6a2ab856",
+      "ee480bfd244091e7eea5363f530a43668881c0f2",
+      "e61708aa18a130f901a8425e06531a880799c63d"
     ],
     "news.json": [
-      "e9288e624e645a6a4054195a03e5bd5a6b0c239f"
+      "ee99bddfcbcfd95554b3d8f13c22b2c3aca149a4"
     ]
   }
 }
