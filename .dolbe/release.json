@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 19,
-    "Version": "0.1.14",
-    "Notes": "NPC 대화에서 15초 등 시간 전체를 같은 색으로 강조하고 전투 제한과 복귀 시간을 구분했습니다.",
+    "Sequence": 20,
+    "Version": "0.1.15",
+    "Notes": "광장 상점에 상품 검색, 가격 목록과 장바구니를 추가했습니다. 구매와 판매를 구분하고 보유 금액, 수량, 거래 합계를 한 화면에 표시합니다. 서버 업데이트 후 상인에게 말을 걸면 새 상점을 이용할 수 있습니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "ed17aa9c7f54fe296536364fcd9e5dd59ef2b2ffdd4e6db426c0329db22b9525",
-        "Size": 12498944
+        "SHA256": "d878bcd506d443d309f554b7a2e97f57457495667c48876517f6839d57f1da56",
+        "Size": 12521472
       },
       {
         "Name": "loop.mp4",
@@ -38,31 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "3a3d64f56fb670950bb30001a01cfd4d5439c1174898c2d7dbb6a5afd2b23e14",
-        "Size": 269
+        "SHA256": "91c27b2d516ac74f2786432c5424680de5784f5b5d928b4f11ef69ee72846ae9",
+        "Size": 281
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "76a8a85d0c1bc1650ffc8e6ac8afe06d4d3c994b",
-      "49d34d106ee9ee02d087c5a972d26a63bf3053ba",
-      "88fb7de61677f2f4d2c2de3ea4f6c3f98f01e24a",
-      "92cb680755751e76e72f2915439a97f0dfbcd7cb",
-      "e6fcdf45f96c65bf174074a03f35e8503f96d7b7",
-      "fa8e5d1ec6458446468f8bdc26aefa3fb323f128",
-      "94e3ad77464554a803d65f2fab0194cf103f0423",
-      "f417c6714a588f32d8289c89e8131cd77d0fd722",
-      "c673e8defb7a21eaaabd4b9daf3af8617c4cd83f",
-      "73f09ee11ac537635d201948a8ddcb08da8fe65d",
-      "d427ddd3e1eaacf6d1fdb5015ef653c9d8d62ec4",
-      "38cafbb41d7df2789df082da9fc90a169c29aa6a",
-      "deba0dc66466f22675b97e950e9856ae493baf1e",
-      "8f5add1ff7833efa44fb63607237b56db98ccb34",
-      "2631665011801cf6e716df43233b244df41643b6"
+      "d962ece50aa6ec554781e5e5fbf8c19c4e476e30",
+      "74b893520f88aa433960020dc2655a96583aec44",
+      "e643057a4e95b12a59ef9965abaa6b4e4dd4e18d",
+      "8872311f92289d594c24c446744b9e6ced992dd2",
+      "7c2b99e70b6f01e83dd8054386244f84cad98990",
+      "f33217f1334339724c8976803be0f860fe4a99ec",
+      "c655420d16f5569e2061e81bbc79e13e3c78a077",
+      "d1da15a55a3bef54149b08fa20ef3bc1dcc278c2",
+      "33f4176d2e15c111f5a132c32d622dc1fba71a27",
+      "b3eb568cf269615f79448c3fb6f7219714fadc1f",
+      "434868757b9e2640e80553a4eca03f5de128992a",
+      "9996cbe3e4143067a99f69c279959e5992e06a9b",
+      "ee0957de6aaa84eac89c6e4c69f5d1a8f99ca239",
+      "b3ce05e2ef078d5353171f2ab4487f07ef8fc21e",
+      "868ae8a5dc367e948bd3bac6a14004d29b4ac046"
     ],
     "news.json": [
-      "cd0a793d510b8091b086ee6209a5f14f7ddbe046"
+      "f2eb1f06833f66ec3c3eaa7e766e79bbccc1bd84"
     ]
   }
 }
