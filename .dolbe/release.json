@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 21,
-    "Version": "0.1.16",
-    "Notes": "상점의 좌우 클릭을 바로잡아 판매 탭, 삭제, 비우기와 거래 확정 버튼을 수정했습니다. 가방과 잔액 안내를 추가하고 상점과 NPC 대화창을 밝은 색으로 변경했습니다.",
+    "Sequence": 22,
+    "Version": "0.1.17",
+    "Notes": "NPC 질문 중 커서 위치를 유지하고, 왼쪽 판매 목록에서 단축창 물건도 직접 선택할 수 있게 수정했습니다. 일괄 담기는 계속 단축창을 제외합니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "c0fe0ab33d3a67d2e2e48b7bbbb849dee054c92ce38441640ebe3f6a6d9d8cf3",
-        "Size": 12523008
+        "SHA256": "d5dbc415de1bd72395976a6aab47b30b1ebf75e94463047de3e7d0cbab8bb5f1",
+        "Size": 12523520
       },
       {
         "Name": "loop.mp4",
@@ -38,31 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "9fd06496b27b0e07779773d613a9a07d39b54e4259446e66a51414783b0195cf",
-        "Size": 282
+        "SHA256": "1c735be81f6a0c3c8d25a551ca9f5002fc5e2c622a394ce8dca2429ee486c93b",
+        "Size": 287
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "146d7cadd6a6905c8e6e76372d52cf4cb14d9612",
-      "42b6707b27bae5a01f7aeba3e87b88038b1fc075",
-      "b21517839fbda9f5863efe1c2755c253cd716d55",
-      "af3d88fa8ee5fed9a08559868e770ef074704907",
-      "758bc52f16aa9852d6af6b408585102c3c4d3c7d",
-      "ecf43e77f5cca0fbd836050a70d8a7b05ddc13df",
-      "8299922d60e70d851065d8f8cc0fdc2faae5847c",
-      "c4505f086b079436b6269ccfef9fc5cf6f193dba",
-      "15b28cbfd150ef7520b77d8f55c28f0b0dd972bc",
-      "360389aea4d032c2bb37c0737e0fe0d28a6632e7",
-      "2e606c6f96ec08a55c635d1c6847051eaaf3f874",
-      "cc6c4c860bcaba20fca3496e460fa8a3cc759904",
-      "936fa741457d88b8d38df7b79c6a77605e9f767e",
-      "83ac7cfba6cc11c00cfba17ebf403da13fe54cbc",
-      "07d322ff18ded6595761477436e0c3b00bf3a8b4"
+      "68800bc1e87f03c1365da7035dd09109f8745a9d",
+      "30aa33e1428999a6fe415078979bfbc560a218fe",
+      "a956a920ba317997be6c100cdb60576f1fc9d5ef",
+      "0e779db08a27b1f5311b20b9106d4b68a263020a",
+      "ecef4cd63ca3b0d7c760639e802fa1ce3260a8ec",
+      "423e5b38f068a4d0bfcb3985230ed251677c86f4",
+      "a839e8d7d1c6e21f83282d0aecdbf4312f81501e",
+      "18a308ab62201ede4f9c02a929bbd632a71da00f",
+      "f74ec14c023f7a0402ebea196ddcc2e881acfff6",
+      "24bdeb7ac979a5a64eccd476968ea70ed483b2bc",
+      "434186db99b5957035ce3b83dba782879a6244bd",
+      "4ce83de799f4c0204fc2e2209f9baaeb3811235c",
+      "9f7a538f1ea8b7ccf03c6a7f9d4155f9f35b6901",
+      "d703fdb39aa05cbc29551b2f299da6677cedc48e",
+      "af09371163f08a863aee4913deeecece6eabc7a6"
     ],
     "news.json": [
-      "7ea75229237b9946f6c621ec20901718c212514e"
+      "c016bf09526b15f163ba6ca43db70d5fda12c368"
     ]
   }
 }
