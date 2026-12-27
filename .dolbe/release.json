@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 22,
-    "Version": "0.1.17",
-    "Notes": "NPC 질문 중 커서 위치를 유지하고, 왼쪽 판매 목록에서 단축창 물건도 직접 선택할 수 있게 수정했습니다. 일괄 담기는 계속 단축창을 제외합니다.",
+    "Sequence": 23,
+    "Version": "0.1.18",
+    "Notes": "서버 재시작, 강제 퇴장, 접속 실패 시 사유를 확인하고 버튼이나 Esc를 누르면 돌비 런처로 돌아갑니다. 접속 취소 시에도 기본 서버 목록으로 넘어가지 않습니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "d5dbc415de1bd72395976a6aab47b30b1ebf75e94463047de3e7d0cbab8bb5f1",
-        "Size": 12523520
+        "SHA256": "815174525bace2060ba0f8a7b05f2959a7078810889219e7401e48f0baf8fe6a",
+        "Size": 12528128
       },
       {
         "Name": "loop.mp4",
@@ -38,31 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "1c735be81f6a0c3c8d25a551ca9f5002fc5e2c622a394ce8dca2429ee486c93b",
-        "Size": 287
+        "SHA256": "742199eb6c18d241cd61e34e287db30b9b2bb16ff966817a69f1d0ce2b69608c",
+        "Size": 265
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "68800bc1e87f03c1365da7035dd09109f8745a9d",
-      "30aa33e1428999a6fe415078979bfbc560a218fe",
-      "a956a920ba317997be6c100cdb60576f1fc9d5ef",
-      "0e779db08a27b1f5311b20b9106d4b68a263020a",
-      "ecef4cd63ca3b0d7c760639e802fa1ce3260a8ec",
-      "423e5b38f068a4d0bfcb3985230ed251677c86f4",
-      "a839e8d7d1c6e21f83282d0aecdbf4312f81501e",
-      "18a308ab62201ede4f9c02a929bbd632a71da00f",
-      "f74ec14c023f7a0402ebea196ddcc2e881acfff6",
-      "24bdeb7ac979a5a64eccd476968ea70ed483b2bc",
-      "434186db99b5957035ce3b83dba782879a6244bd",
-      "4ce83de799f4c0204fc2e2209f9baaeb3811235c",
-      "9f7a538f1ea8b7ccf03c6a7f9d4155f9f35b6901",
-      "d703fdb39aa05cbc29551b2f299da6677cedc48e",
-      "af09371163f08a863aee4913deeecece6eabc7a6"
+      "2f8067dc963ec6af644283365c337e1d02000ec3",
+      "e919493a4afd477529013d1b9157494fd4457360",
+      "10b31a88bd8c67e7f8ccf59dba213e42a160fe5a",
+      "31c76547fff886f62c9fed0da664607af7827ae4",
+      "f8fe946aed2110a986ba905a38bd3f5e2ad54e34",
+      "812f98195a39d5d0b70eb6612199384f144045ba",
+      "bbdda3ad84080e930b09b4137050ee7bf2890dff",
+      "b987b11efe9c8b966c0fd3292537df9acce829e9",
+      "71278455146a5fb2fc27a7a26479f7771e63832d",
+      "bb93cbbe4febc8cb31fb45d7707223f576a60fb3",
+      "f2f92b31180bd55a65274fc780c4eda66de0394c",
+      "947d5b1b488a59c196e89daf4a9c8c71c61bf77b",
+      "58f82cecb2391a2d9e2707d65b35a5403da5a1db",
+      "4645500ebf743fc1e6e3ea2fa8814edfab983691",
+      "18afd99b70a000bbbaf2b9170890fb07d11993ba"
     ],
     "news.json": [
-      "c016bf09526b15f163ba6ca43db70d5fda12c368"
+      "4c58d3a18b3d0f8dd8f0973b649c28e97aa3a40f"
     ]
   }
 }
