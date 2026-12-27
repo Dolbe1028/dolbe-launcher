@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 23,
-    "Version": "0.1.18",
-    "Notes": "서버 재시작, 강제 퇴장, 접속 실패 시 사유를 확인하고 버튼이나 Esc를 누르면 돌비 런처로 돌아갑니다. 접속 취소 시에도 기본 서버 목록으로 넘어가지 않습니다.",
+    "Sequence": 24,
+    "Version": "0.1.19",
+    "Notes": "오른쪽 위 원형 미니맵과 놀이터 광장 표식, V 키 4배 줌, 한/영 키 전환을 추가했습니다. 광장 이웃 5명과 짧은 대화를 나눌 수 있습니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "815174525bace2060ba0f8a7b05f2959a7078810889219e7401e48f0baf8fe6a",
-        "Size": 12528128
+        "SHA256": "401fe2c34ccde9ed5a089916459d58250a30a5e9e9adadef47cfdd4644937037",
+        "Size": 12540928
       },
       {
         "Name": "loop.mp4",
@@ -38,31 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "742199eb6c18d241cd61e34e287db30b9b2bb16ff966817a69f1d0ce2b69608c",
-        "Size": 265
+        "SHA256": "413dc752e96c5aaa4b4a4e5edf45c362225a90cce23a67b97540bc5e70ee36b5",
+        "Size": 327
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "2f8067dc963ec6af644283365c337e1d02000ec3",
-      "e919493a4afd477529013d1b9157494fd4457360",
-      "10b31a88bd8c67e7f8ccf59dba213e42a160fe5a",
-      "31c76547fff886f62c9fed0da664607af7827ae4",
-      "f8fe946aed2110a986ba905a38bd3f5e2ad54e34",
-      "812f98195a39d5d0b70eb6612199384f144045ba",
-      "bbdda3ad84080e930b09b4137050ee7bf2890dff",
-      "b987b11efe9c8b966c0fd3292537df9acce829e9",
-      "71278455146a5fb2fc27a7a26479f7771e63832d",
-      "bb93cbbe4febc8cb31fb45d7707223f576a60fb3",
-      "f2f92b31180bd55a65274fc780c4eda66de0394c",
-      "947d5b1b488a59c196e89daf4a9c8c71c61bf77b",
-      "58f82cecb2391a2d9e2707d65b35a5403da5a1db",
-      "4645500ebf743fc1e6e3ea2fa8814edfab983691",
-      "18afd99b70a000bbbaf2b9170890fb07d11993ba"
+      "309706293754815b989c9b8792535d67b27bb8cc",
+      "03e66464baca1af7d14d33aff125ff112211d2b9",
+      "a31be65a162327b52301570d9db60074182f3c94",
+      "8d8ae3ac1cfd0dec9a286268e9bd625d5901f885",
+      "5a54cb298c2bb0736efd79f98e3f10a77b8d6d7e",
+      "e1b293511669b51a8a2f3c949aae9df9d3a49371",
+      "dc0b28f37d95603a76dadf63259b436adacd39b1",
+      "dd6b6913c38eb7021dca9ec390a501bfb0347618",
+      "862bbfa127285fed8c53a1f380e9a87b32cf0f3d",
+      "11e4e777a30000a1e2cfdb3812fdaafd55897993",
+      "f1e0e2af6e8fbd2278bc7d75cfffec04d1cb9b3f",
+      "b6bb65d714ffbc5e952b0a4abe9443dc45789c24",
+      "4b6091e4ad7500346128c2efc29cf81bb5afe26e",
+      "540e981e3e536e1fadbf593171a9e29b121790a5",
+      "b54b20c6a13e5d12e2c7a8b06158ba675fa3485f"
     ],
     "news.json": [
-      "4c58d3a18b3d0f8dd8f0973b649c28e97aa3a40f"
+      "e9288e624e645a6a4054195a03e5bd5a6b0c239f"
     ]
   }
 }
