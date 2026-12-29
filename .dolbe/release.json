@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 28,
-    "Version": "0.1.23",
-    "Notes": "전투 중 몹을 쉽게 구별할 수 있도록 피글린·좀비화 피글린 등 주요 몹에 기본 외형을 적용했습니다. 마른 밭은 밝은 황토색으로, 젖은 밭은 물빛이 비치는 진한 갈색으로 표시됩니다.",
+    "Sequence": 29,
+    "Version": "0.1.24",
+    "Notes": "개인설정에서 텍스처와 셰이더를 따로 고르고 미리 볼 수 있습니다. 새 골든 아워와 기존 피크닉, 셰이더 끄기를 지원합니다. 내 스킨에서 현재 스킨과 이 PC에 저장한 스킨을 다시 적용할 수 있습니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "be2a500df43908ebd7c07dab0c66a52a7800bd105a0a0fb7e8c53f5dfb5fc1ef",
-        "Size": 12761088
+        "SHA256": "b35ce1c3cc79b9f1101643459a5127a975ede05d28991bc539071b8fe7c40d55",
+        "Size": 13210624
       },
       {
         "Name": "loop.mp4",
@@ -38,31 +38,32 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "d1ed19b3b56e7c4e9303e9ad5d52ac6a9a34d6b2c1999906080553de79ec34ab",
-        "Size": 268
+        "SHA256": "b264aa649c885685a0f0f77aa9ebb471fd5efcb4313c5aa94aabd59bc68a02f3",
+        "Size": 248
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "ea3bac8a47a1d87016d205e246c09cd21598d1b7",
-      "1f68516df0bcb387417e670a50fa17ffc86006b9",
-      "802e6b982b1d976c1610a195a2f9988a620f106d",
-      "cc8ac98568021f2b8da83cc392bbee851d9b7b14",
-      "0672d1ee1b177d65c17662a4aa670e262f50ee9a",
-      "ba858da88fdd80457c5262570fa0c6a7e79f00f5",
-      "5e09e02d311abc059c017459ab5e32638e507aed",
-      "f35275c0d582e601f4ec0cc94d9550baf71d9d78",
-      "1289b1d818b38ba4c9d169b41a2ed64d9f96b151",
-      "af0d642a6ee33410cf39c6a079d1b1240dec9f27",
-      "db3a4abeefc7475d23f642b6d32f47588ea347ee",
-      "bff8cd2e2c365a12c627bf1170bb979948b15e15",
-      "03915f5340335ab3ac3bddf38547f764bb8a0993",
-      "e1128924350fee321131b4b90cd0f19f20289052",
-      "d22b3f7d204b8fef23f0bb568aedea58e36a4339"
+      "7e30fd89f131fea4030c0a551011f8dd402ddb38",
+      "b0edcd3dca5b67429fb04ecfe5e95bbc243f7f50",
+      "ed01090372a7d20a33d0d646e3784e23fa959da9",
+      "3c7890fb572e2ce3947e1188281b7eccc9bc2195",
+      "878845896fc3c4c204ca3256ba6dac7c92f3fbc9",
+      "b60dee17df7ab464a2a0f19a7f5a36dd61332579",
+      "5ae7c5f805a6f6618b66808e6d724197eff14c42",
+      "7f4828ce60d9a733f82362aa85a116ec7ac789a5",
+      "399893907ca99bd33b58a79efdadb06dad1ef894",
+      "33a1bd40ef2a71411af25a4f30a7416728d9e0b1",
+      "75557c9909eb7bcf9af427c0ac796b4be325c20d",
+      "e7d8a0d71b42cc94afbd0592a42d76b8a482d70d",
+      "17823b5892ccd749534705029a3c0223788584e0",
+      "bd751dc3081a7888cc483114a641b3dfe403ff20",
+      "1937cbd79cfe87abe14b425a940d5a4c6e255441",
+      "7b22cea05381978ff51aab8435774e7f63fd4a0f"
     ],
     "news.json": [
-      "dcca3e1a416fdc2b901a98e2936db9c4d7260a1b"
+      "402cee263d9a0ec35399c66fc714510479ac06bd"
     ]
   }
 }
