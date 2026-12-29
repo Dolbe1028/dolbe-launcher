@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 26,
-    "Version": "0.1.21",
-    "Notes": "계정 관리에 스킨 변경을 추가했습니다. PNG의 앞뒤 모습을 확인하고 클래식 또는 슬림을 선택한 뒤 로그인한 Minecraft Java Edition 계정에 적용할 수 있습니다.",
+    "Sequence": 27,
+    "Version": "0.1.22",
+    "Notes": "전체 지도 · M 또는 채운 지도를 들고 허공에 우클릭. 휠로 확대·축소, 드래그 이동, Space 내 위치, Esc 닫기. 피크닉 시네마틱의 조명·그림자·바람을 적용했습니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "00f79a8d491e7e5a2b5acda873dc77d4f3c0314240d844067fcfe248ced05320",
-        "Size": 12707840
+        "SHA256": "9348aa20b2a451f5ff333ded887b9f8487add2a5dfd9377408609b2470f81e89",
+        "Size": 12721152
       },
       {
         "Name": "loop.mp4",
@@ -38,31 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "6eaa4741a442e4025311aea99369a84a423046830c3f48a216a2ee71d977f171",
-        "Size": 230
+        "SHA256": "29e816ab739a16dd266437b470318ff3c58618e077ceded69425182c5f62bc58",
+        "Size": 296
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "80671a60159ec05d86cbdf75209ba9e856ac218f",
-      "cc88fc5ae99b741ca92a9289cf95a7db120cc23a",
-      "d1c91136f13875ef2bbdc0b2c48a0fe8d0cf127d",
-      "3e59cfe33ac399716e2c46039c56f94db39f3dd8",
-      "7f80d3d7a9795fd2199081d26aab7e3c7799d70f",
-      "96ad78fad887b0e2160e0137f8f1a9e7daf044e4",
-      "be38c836e4c6c3cd4d6d8a3463d9dbadb189aa75",
-      "5b4411492075b87466d6754b153166f82c63d7f2",
-      "4f32ef0e247025db7bf6f21d5e8d1225914ab174",
-      "55ea13d837c8f6bbcd025002d4a5c9881262edf8",
-      "8b7d93cdd8ef9fcfe914312bd99117dd43dfec1f",
-      "2c98e3e5c68a06d9055bcff1e699b8c59c650a8d",
-      "99e0185052cb32c58634a54abf975318f883aedb",
-      "7390cea8382b17cca145ec4558ad4a504c6ea0b8",
-      "a28701cad415c4c99574e831cc43b9081064a501"
+      "b43f12107dfcdb77c3ea82f0717de1c59cceddb0",
+      "de07bcd40c385a93f567467c950d74f0bd4db65c",
+      "e04e7229bcdc89e818cb37141c709dddc62d1a63",
+      "2fb0028f937f9dacf3d3e96f55c5ff4577c821d1",
+      "432b5bf3bedc5a6cfe2b26fe16b33147e7d3aa9b",
+      "d010e5567abfdf7e3f520b3f0b9998ee7609959c",
+      "a1b3ba2f897b443ebd610451f342faefc61d9983",
+      "274ff9e940c76a430f5dd8c6aec32bad0122b581",
+      "6fd2494fd71a8c5019142fde8712ef2d10d9f00d",
+      "c7b19cdc7bcd243e6b8afa85b21137d2de02b722",
+      "da3056b7748a4e2cb0dd740e2f0fae3153974170",
+      "629ef529126eabdf46cc4623202a5541f5dec8a2",
+      "3ee12166ca99dc85f5ee8e8a7a21bae34c70d6e2",
+      "698a71dbb453f0636a9fad627f0a734344e003f2",
+      "3028e7713cbb0a27414dee66fc7120b2ebc14997"
     ],
     "news.json": [
-      "8211d0d5b203781fc20dbfe6a57424e56ccd5c48"
+      "5a29e611e8d97555e1b8d4749949d5734763c536"
     ]
   }
 }
