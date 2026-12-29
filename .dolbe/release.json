@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 27,
-    "Version": "0.1.22",
-    "Notes": "전체 지도 · M 또는 채운 지도를 들고 허공에 우클릭. 휠로 확대·축소, 드래그 이동, Space 내 위치, Esc 닫기. 피크닉 시네마틱의 조명·그림자·바람을 적용했습니다.",
+    "Sequence": 28,
+    "Version": "0.1.23",
+    "Notes": "전투 중 몹을 쉽게 구별할 수 있도록 피글린·좀비화 피글린 등 주요 몹에 기본 외형을 적용했습니다. 마른 밭은 밝은 황토색으로, 젖은 밭은 물빛이 비치는 진한 갈색으로 표시됩니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "9348aa20b2a451f5ff333ded887b9f8487add2a5dfd9377408609b2470f81e89",
-        "Size": 12721152
+        "SHA256": "be2a500df43908ebd7c07dab0c66a52a7800bd105a0a0fb7e8c53f5dfb5fc1ef",
+        "Size": 12761088
       },
       {
         "Name": "loop.mp4",
@@ -38,31 +38,31 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "29e816ab739a16dd266437b470318ff3c58618e077ceded69425182c5f62bc58",
-        "Size": 296
+        "SHA256": "d1ed19b3b56e7c4e9303e9ad5d52ac6a9a34d6b2c1999906080553de79ec34ab",
+        "Size": 268
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "b43f12107dfcdb77c3ea82f0717de1c59cceddb0",
-      "de07bcd40c385a93f567467c950d74f0bd4db65c",
-      "e04e7229bcdc89e818cb37141c709dddc62d1a63",
-      "2fb0028f937f9dacf3d3e96f55c5ff4577c821d1",
-      "432b5bf3bedc5a6cfe2b26fe16b33147e7d3aa9b",
-      "d010e5567abfdf7e3f520b3f0b9998ee7609959c",
-      "a1b3ba2f897b443ebd610451f342faefc61d9983",
-      "274ff9e940c76a430f5dd8c6aec32bad0122b581",
-      "6fd2494fd71a8c5019142fde8712ef2d10d9f00d",
-      "c7b19cdc7bcd243e6b8afa85b21137d2de02b722",
-      "da3056b7748a4e2cb0dd740e2f0fae3153974170",
-      "629ef529126eabdf46cc4623202a5541f5dec8a2",
-      "3ee12166ca99dc85f5ee8e8a7a21bae34c70d6e2",
-      "698a71dbb453f0636a9fad627f0a734344e003f2",
-      "3028e7713cbb0a27414dee66fc7120b2ebc14997"
+      "ea3bac8a47a1d87016d205e246c09cd21598d1b7",
+      "1f68516df0bcb387417e670a50fa17ffc86006b9",
+      "802e6b982b1d976c1610a195a2f9988a620f106d",
+      "cc8ac98568021f2b8da83cc392bbee851d9b7b14",
+      "0672d1ee1b177d65c17662a4aa670e262f50ee9a",
+      "ba858da88fdd80457c5262570fa0c6a7e79f00f5",
+      "5e09e02d311abc059c017459ab5e32638e507aed",
+      "f35275c0d582e601f4ec0cc94d9550baf71d9d78",
+      "1289b1d818b38ba4c9d169b41a2ed64d9f96b151",
+      "af0d642a6ee33410cf39c6a079d1b1240dec9f27",
+      "db3a4abeefc7475d23f642b6d32f47588ea347ee",
+      "bff8cd2e2c365a12c627bf1170bb979948b15e15",
+      "03915f5340335ab3ac3bddf38547f764bb8a0993",
+      "e1128924350fee321131b4b90cd0f19f20289052",
+      "d22b3f7d204b8fef23f0bb568aedea58e36a4339"
     ],
     "news.json": [
-      "5a29e611e8d97555e1b8d4749949d5734763c536"
+      "dcca3e1a416fdc2b901a98e2936db9c4d7260a1b"
     ]
   }
 }
