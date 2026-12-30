@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 29,
-    "Version": "0.1.24",
-    "Notes": "개인설정에서 텍스처와 셰이더를 따로 고르고 미리 볼 수 있습니다. 새 골든 아워와 기존 피크닉, 셰이더 끄기를 지원합니다. 내 스킨에서 현재 스킨과 이 PC에 저장한 스킨을 다시 적용할 수 있습니다.",
+    "Sequence": 30,
+    "Version": "0.1.25",
+    "Notes": "지옥과 동굴에서 현재 높이와 이어진 통로, 계단, 물과 용암을 미니맵에 표시합니다. 지상으로 나오면 지표 지도로 자동 전환됩니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "b35ce1c3cc79b9f1101643459a5127a975ede05d28991bc539071b8fe7c40d55",
-        "Size": 13210624
+        "SHA256": "f9be33c99adc6235d66679f9384d3e70282e80f5c5a18154213e3e637ea784ad",
+        "Size": 13215744
       },
       {
         "Name": "loop.mp4",
@@ -38,32 +38,32 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "b264aa649c885685a0f0f77aa9ebb471fd5efcb4313c5aa94aabd59bc68a02f3",
-        "Size": 248
+        "SHA256": "4023154ed14eb1105b45789f31575520b24303e81b247697d95a980bdc40adc0",
+        "Size": 286
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "7e30fd89f131fea4030c0a551011f8dd402ddb38",
-      "b0edcd3dca5b67429fb04ecfe5e95bbc243f7f50",
-      "ed01090372a7d20a33d0d646e3784e23fa959da9",
-      "3c7890fb572e2ce3947e1188281b7eccc9bc2195",
-      "878845896fc3c4c204ca3256ba6dac7c92f3fbc9",
-      "b60dee17df7ab464a2a0f19a7f5a36dd61332579",
-      "5ae7c5f805a6f6618b66808e6d724197eff14c42",
-      "7f4828ce60d9a733f82362aa85a116ec7ac789a5",
-      "399893907ca99bd33b58a79efdadb06dad1ef894",
-      "33a1bd40ef2a71411af25a4f30a7416728d9e0b1",
-      "75557c9909eb7bcf9af427c0ac796b4be325c20d",
-      "e7d8a0d71b42cc94afbd0592a42d76b8a482d70d",
-      "17823b5892ccd749534705029a3c0223788584e0",
-      "bd751dc3081a7888cc483114a641b3dfe403ff20",
-      "1937cbd79cfe87abe14b425a940d5a4c6e255441",
-      "7b22cea05381978ff51aab8435774e7f63fd4a0f"
+      "237842d247ac868d680542b6784f1881cceebd7d",
+      "cf5e526b945e413c78d2cfbbb6dc7b1126ed6ce5",
+      "d57cbcb81b555e48ef95432cd5a8985e2f217862",
+      "4be439846b603876b3f42709095e4e8e5322369a",
+      "351a345e9e94b9139ba53071205652171e22a001",
+      "79d1e16494de2b95526859e1f71f881713b7f4b2",
+      "8d8a7b773b32812366fd5e38a83284d4b6eda2dd",
+      "1f97730763f6c07858146d779923d4e99daaa0ff",
+      "258ce519c50b9ced029231a4387c731665c094ec",
+      "b7591aab69d331fdf8e8dccb62e545002b3a2310",
+      "2ca5d2043a381db8bd112ef6acb4c8d4d2e57a0e",
+      "b7da2277f8b868c31de0987a90ae6fa9b3a9c223",
+      "5d10618e81e5723f28aa9657fdb2f0034c4bbc3d",
+      "0113654e67f427273d6a63dcae5a70e2e69a3025",
+      "6d350c1e8db2f84e303a300d6872d50b3ea5ce3a",
+      "9aebe307ac60e513f222579bc654bba810f8dfbb"
     ],
     "news.json": [
-      "402cee263d9a0ec35399c66fc714510479ac06bd"
+      "84925d003b1c8adf6e75573bd75a5e30d3ff9053"
     ]
   }
 }
