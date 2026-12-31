@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 30,
-    "Version": "0.1.25",
-    "Notes": "지옥과 동굴에서 현재 높이와 이어진 통로, 계단, 물과 용암을 미니맵에 표시합니다. 지상으로 나오면 지표 지도로 자동 전환됩니다.",
+    "Sequence": 31,
+    "Version": "0.1.26",
+    "Notes": "디스코드 연동과 게임 시작 시 반복되는 계정 인증을 줄였습니다. 인증 요청 제한(429)이 발생하면 다시 시도할 수 있는 시각과 남은 시간을 표시합니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "f9be33c99adc6235d66679f9384d3e70282e80f5c5a18154213e3e637ea784ad",
-        "Size": 13215744
+        "SHA256": "8de2156603739e266c3bdcd5d6c07c70ebb760cade5a07ab9e0de653ea1f99e9",
+        "Size": 13254656
       },
       {
         "Name": "loop.mp4",
@@ -38,32 +38,32 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "4023154ed14eb1105b45789f31575520b24303e81b247697d95a980bdc40adc0",
-        "Size": 286
+        "SHA256": "c2b3064d24c41d1d6eb05152392ce67ace6255413d8ad262b75110054824b87b",
+        "Size": 222
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "237842d247ac868d680542b6784f1881cceebd7d",
-      "cf5e526b945e413c78d2cfbbb6dc7b1126ed6ce5",
-      "d57cbcb81b555e48ef95432cd5a8985e2f217862",
-      "4be439846b603876b3f42709095e4e8e5322369a",
-      "351a345e9e94b9139ba53071205652171e22a001",
-      "79d1e16494de2b95526859e1f71f881713b7f4b2",
-      "8d8a7b773b32812366fd5e38a83284d4b6eda2dd",
-      "1f97730763f6c07858146d779923d4e99daaa0ff",
-      "258ce519c50b9ced029231a4387c731665c094ec",
-      "b7591aab69d331fdf8e8dccb62e545002b3a2310",
-      "2ca5d2043a381db8bd112ef6acb4c8d4d2e57a0e",
-      "b7da2277f8b868c31de0987a90ae6fa9b3a9c223",
-      "5d10618e81e5723f28aa9657fdb2f0034c4bbc3d",
-      "0113654e67f427273d6a63dcae5a70e2e69a3025",
-      "6d350c1e8db2f84e303a300d6872d50b3ea5ce3a",
-      "9aebe307ac60e513f222579bc654bba810f8dfbb"
+      "c59a73367143b6c721ea0ff2dca11b197a656152",
+      "683dd1bd0ef0ef4b645e4d9cae09d427aa6bd583",
+      "79cd9eddbbd08b694be9930393d9c3139ee489ed",
+      "13ae3ce410827b010cc6aabbc71b116747c24b75",
+      "802235e87b8e87e5418feb31f29f31bd5023d581",
+      "45b10533f3e61acb01189b254552ed09a0a5f8ab",
+      "dadaf7391bf21c6720a96be2b08fc873b28fc15c",
+      "4f3e020de17bd207876c16a45c8cffeec4763d2f",
+      "2c9a75cf58e4c028ec551669ad272c5eb0fa01df",
+      "b86c0ae3e8ae61147e266dfb8930d9d3a705bca4",
+      "756a763c155a84d834db5775109799146b98964d",
+      "4d2e44fd739f9849c10d84c2449e51b2ccfe5077",
+      "2fa72f05df62c5dcd0357d108d5a3c355e7e2948",
+      "cc83f970f7ce47059b497c565169c64e4f1d94d4",
+      "06935aec9f6526e60ab6bcb9104940acf8eefec0",
+      "04096b1248c3b470dd03a022ba713aed59a59f0b"
     ],
     "news.json": [
-      "84925d003b1c8adf6e75573bd75a5e30d3ff9053"
+      "9e0b401912bfc2b9ceb720305f606f03816318b1"
     ]
   }
 }
