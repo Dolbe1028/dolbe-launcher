@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 33,
-    "Version": "0.1.28",
-    "Notes": "광장 대장간 앞 X 403 Y 85 Z 305에 수리공 담금이 찾아왔습니다. 장비를 선택하고 수리비를 확인한 뒤 수리하기를 누르면 이름과 인챈트를 유지하고 내구도만 복원합니다. 광장 NPC 14명의 의상과 소품도 새로 제작했습니다.",
+    "Sequence": 34,
+    "Version": "0.1.29",
+    "Notes": "광장 NPC 14명의 얼굴과 대화 초상화를 픽셀 스타일로 바꾸고 상점별로 직업에 맞는 옷과 도구를 적용했습니다. 기존 상점과 장비 수리 방식은 그대로입니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "f7c7480a46387a358741b95a31182fabbe478ea211b1d075a7ec9342a21b26e2",
-        "Size": 13747712
+        "SHA256": "df423a9edb75bb742cd5c49910770b417e6e7b83b0cae231ac93cf086ed3dac4",
+        "Size": 13714944
       },
       {
         "Name": "loop.mp4",
@@ -38,33 +38,33 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "dbf5ecdb33b3089cc7b187a87dc6857c1142c379468749d1167cbda9afe6464f",
-        "Size": 365
+        "SHA256": "1f6983fbc5d86da2238c79bb40018a37e6ca1c61033f3c7650b068e4d4d8c224",
+        "Size": 268
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "fc5f108024f3c12c99b28a4b7ad5177c6dfbf2fc",
-      "6ac8855f64354d5ecb30a6a8cca7f404e8e29613",
-      "e2e9efc25bc11073ad25ea0f675ec1f7440d6e02",
-      "4fcbbe93862237c9bcd26fb6d29728b056769e15",
-      "bf2a1e41b40bbb97dbab7eac452bc5704b505a0b",
-      "01cfb47753bcf88fa042defa46adeee7f29adfa1",
-      "e00c5db94ca6796c6108b513e148364a2e3f3397",
-      "c90b254368759c97d6370ea440cd4e686f829820",
-      "c82190d37d82334a53987c2627d4f975b129d3e5",
-      "fd7d85c88aca10319a9b16a8fb40180135d94679",
-      "c94193d37e8ebfe36dc55b595b2cc4d22c4045a1",
-      "a5e2f9b1f3ecb7d26cb7593f9faab4a5d1d3dae4",
-      "bcfe7beb92339d491bef85bad1af567790747f5d",
-      "a99304d1180394d135d530863104395efffbdb08",
-      "8a34c97d055c41c70af862a183b8d8ad58bf27b6",
-      "a88b2a7bffcf3f28c7bb639f5b12ddbb8b1326db",
-      "d00737ee77860c9144d99f9aad8723b1da8a650c"
+      "45bec304490b14e00054c96e17940fc3c8cc5f7f",
+      "0cf77b72650b7373e7b6f8ffae7187d7abf7f435",
+      "67fe3e30b02ef8d74d2e46357a34d51a04a26665",
+      "0d4e7a4a926566c5a0f2ca4095faf17f8abdb040",
+      "1720765f8f1bda78bcabd7484eac87adb6cc3e82",
+      "66d07ae77e9f1588d9dc23acb8da307eb29c15ae",
+      "c4ebee1f3f235853480d24dd070ff4d4083523e6",
+      "ecb43397cc35b0f980f4c60f40c9636df1f19e17",
+      "aea35b7bb4fd211963a5c61173412e3c127db0be",
+      "a35e29cf08f3d52a858d5eeaa2731928ef40552a",
+      "c1f5540216be35d4661bae6b87ddacc6046ba494",
+      "6ef98f311dcb075d4eef99a62f829bbbf3a2043c",
+      "ea98305afeead2a4d9826289f46b0ff42ca35280",
+      "15dc7ba3cd2dc573b20c8da05eb6eb6d95f2985a",
+      "88273d90193ea5fa17362417aab95ecc6ec5240f",
+      "e70a1763e76a47bb3e622b8db7c4938ab3c76d5e",
+      "38860ebcbdffe336a527a698815daccf66b7697c"
     ],
     "news.json": [
-      "19a887213340a4acd5e4590805c1b86522bfeabc"
+      "d75180ecb87432bfc16e3b148cef639cc11c70fc"
     ]
   }
 }
