@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 31,
-    "Version": "0.1.26",
-    "Notes": "디스코드 연동과 게임 시작 시 반복되는 계정 인증을 줄였습니다. 인증 요청 제한(429)이 발생하면 다시 시도할 수 있는 시각과 남은 시간을 표시합니다.",
+    "Sequence": 32,
+    "Version": "0.1.27",
+    "Notes": "M 지도에서 우클릭으로 목적지를 설정하고 동료 얼굴에 마우스를 올려 이름을 확인할 수 있습니다. 미니맵 범위와 효과 시간 표시, 좌표 위치, 상점 검색창을 개선하고 손에 든 아이템 조명과 부드러운 색감을 적용했습니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "8de2156603739e266c3bdcd5d6c07c70ebb760cade5a07ab9e0de653ea1f99e9",
-        "Size": 13254656
+        "SHA256": "e05a42b97067f3dae763e22c8116807384e4e4d341338b8395b6ba7fd78e2f5c",
+        "Size": 13303296
       },
       {
         "Name": "loop.mp4",
@@ -38,32 +38,32 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "c2b3064d24c41d1d6eb05152392ce67ace6255413d8ad262b75110054824b87b",
-        "Size": 222
+        "SHA256": "53c56c4531698cee861ce2a51cbe6c83b5e05834eb24588d471fae62b8dec2af",
+        "Size": 240
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "c59a73367143b6c721ea0ff2dca11b197a656152",
-      "683dd1bd0ef0ef4b645e4d9cae09d427aa6bd583",
-      "79cd9eddbbd08b694be9930393d9c3139ee489ed",
-      "13ae3ce410827b010cc6aabbc71b116747c24b75",
-      "802235e87b8e87e5418feb31f29f31bd5023d581",
-      "45b10533f3e61acb01189b254552ed09a0a5f8ab",
-      "dadaf7391bf21c6720a96be2b08fc873b28fc15c",
-      "4f3e020de17bd207876c16a45c8cffeec4763d2f",
-      "2c9a75cf58e4c028ec551669ad272c5eb0fa01df",
-      "b86c0ae3e8ae61147e266dfb8930d9d3a705bca4",
-      "756a763c155a84d834db5775109799146b98964d",
-      "4d2e44fd739f9849c10d84c2449e51b2ccfe5077",
-      "2fa72f05df62c5dcd0357d108d5a3c355e7e2948",
-      "cc83f970f7ce47059b497c565169c64e4f1d94d4",
-      "06935aec9f6526e60ab6bcb9104940acf8eefec0",
-      "04096b1248c3b470dd03a022ba713aed59a59f0b"
+      "513ac6f21eb097f3c38b97b28301e1c4425643af",
+      "4247240b0c84751e8fd08706c0410bef897aee5f",
+      "fa285bf0a909977cdd06686b6f2148544e28aa7b",
+      "e566004c5f0e1bd226b5bad4c1391316188588bc",
+      "3d754630ca8e3a7848f0f8cb79bc0b934542067e",
+      "4d8c623bd8863747617cd2488e0b08ed32e09aff",
+      "b107990e4bec34845440631905176513e32a31ef",
+      "7de5a9b8524ae7dad5fce004063f789fb4418bc7",
+      "89d79f3950794d68eaa7ba7c45007e6138b40135",
+      "360a3e37e03bdd4b3fc84dfaea38548f3fe6709b",
+      "9fa69b3f5014a958017c47b662b59889480efb3b",
+      "695261f1cd1a08e067b6d69aa75d5f8c36ed7c41",
+      "aa7453f4dd556d772ddb046f987495487b1f3f49",
+      "326df989a7ccf5178517edd2dbb2d204bb988a3f",
+      "e2567318fcc9061138bb7fdf60bb2e88e2fd8782",
+      "45947e21bf5e26e166a38f34e556f086b88383e6"
     ],
     "news.json": [
-      "9e0b401912bfc2b9ceb720305f606f03816318b1"
+      "adc1596faea0ff706794bbd0f0779f4e725336f7"
     ]
   }
 }
