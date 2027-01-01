@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 32,
-    "Version": "0.1.27",
-    "Notes": "M 지도에서 우클릭으로 목적지를 설정하고 동료 얼굴에 마우스를 올려 이름을 확인할 수 있습니다. 미니맵 범위와 효과 시간 표시, 좌표 위치, 상점 검색창을 개선하고 손에 든 아이템 조명과 부드러운 색감을 적용했습니다.",
+    "Sequence": 33,
+    "Version": "0.1.28",
+    "Notes": "광장 대장간 앞 X 403 Y 85 Z 305에 수리공 담금이 찾아왔습니다. 장비를 선택하고 수리비를 확인한 뒤 수리하기를 누르면 이름과 인챈트를 유지하고 내구도만 복원합니다. 광장 NPC 14명의 의상과 소품도 새로 제작했습니다.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "e05a42b97067f3dae763e22c8116807384e4e4d341338b8395b6ba7fd78e2f5c",
-        "Size": 13303296
+        "SHA256": "f7c7480a46387a358741b95a31182fabbe478ea211b1d075a7ec9342a21b26e2",
+        "Size": 13747712
       },
       {
         "Name": "loop.mp4",
@@ -38,32 +38,33 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "53c56c4531698cee861ce2a51cbe6c83b5e05834eb24588d471fae62b8dec2af",
-        "Size": 240
+        "SHA256": "dbf5ecdb33b3089cc7b187a87dc6857c1142c379468749d1167cbda9afe6464f",
+        "Size": 365
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "513ac6f21eb097f3c38b97b28301e1c4425643af",
-      "4247240b0c84751e8fd08706c0410bef897aee5f",
-      "fa285bf0a909977cdd06686b6f2148544e28aa7b",
-      "e566004c5f0e1bd226b5bad4c1391316188588bc",
-      "3d754630ca8e3a7848f0f8cb79bc0b934542067e",
-      "4d8c623bd8863747617cd2488e0b08ed32e09aff",
-      "b107990e4bec34845440631905176513e32a31ef",
-      "7de5a9b8524ae7dad5fce004063f789fb4418bc7",
-      "89d79f3950794d68eaa7ba7c45007e6138b40135",
-      "360a3e37e03bdd4b3fc84dfaea38548f3fe6709b",
-      "9fa69b3f5014a958017c47b662b59889480efb3b",
-      "695261f1cd1a08e067b6d69aa75d5f8c36ed7c41",
-      "aa7453f4dd556d772ddb046f987495487b1f3f49",
-      "326df989a7ccf5178517edd2dbb2d204bb988a3f",
-      "e2567318fcc9061138bb7fdf60bb2e88e2fd8782",
-      "45947e21bf5e26e166a38f34e556f086b88383e6"
+      "fc5f108024f3c12c99b28a4b7ad5177c6dfbf2fc",
+      "6ac8855f64354d5ecb30a6a8cca7f404e8e29613",
+      "e2e9efc25bc11073ad25ea0f675ec1f7440d6e02",
+      "4fcbbe93862237c9bcd26fb6d29728b056769e15",
+      "bf2a1e41b40bbb97dbab7eac452bc5704b505a0b",
+      "01cfb47753bcf88fa042defa46adeee7f29adfa1",
+      "e00c5db94ca6796c6108b513e148364a2e3f3397",
+      "c90b254368759c97d6370ea440cd4e686f829820",
+      "c82190d37d82334a53987c2627d4f975b129d3e5",
+      "fd7d85c88aca10319a9b16a8fb40180135d94679",
+      "c94193d37e8ebfe36dc55b595b2cc4d22c4045a1",
+      "a5e2f9b1f3ecb7d26cb7593f9faab4a5d1d3dae4",
+      "bcfe7beb92339d491bef85bad1af567790747f5d",
+      "a99304d1180394d135d530863104395efffbdb08",
+      "8a34c97d055c41c70af862a183b8d8ad58bf27b6",
+      "a88b2a7bffcf3f28c7bb639f5b12ddbb8b1326db",
+      "d00737ee77860c9144d99f9aad8723b1da8a650c"
     ],
     "news.json": [
-      "adc1596faea0ff706794bbd0f0779f4e725336f7"
+      "19a887213340a4acd5e4590805c1b86522bfeabc"
     ]
   }
 }
