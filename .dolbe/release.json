@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 34,
-    "Version": "0.1.29",
-    "Notes": "광장 NPC 14명의 얼굴과 대화 초상화를 픽셀 스타일로 바꾸고 상점별로 직업에 맞는 옷과 도구를 적용했습니다. 기존 상점과 장비 수리 방식은 그대로입니다.",
+    "Sequence": 35,
+    "Version": "0.1.30",
+    "Notes": "돌비의 놀이터 r35",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "df423a9edb75bb742cd5c49910770b417e6e7b83b0cae231ac93cf086ed3dac4",
-        "Size": 13714944
+        "SHA256": "8899e369e4eec7724a63e76e14cbbefb17bc8a62fe63157726d6b49ab2938de5",
+        "Size": 13814272
       },
       {
         "Name": "loop.mp4",
@@ -45,26 +45,24 @@
   },
   "chunks": {
     "Client.exe": [
-      "45bec304490b14e00054c96e17940fc3c8cc5f7f",
-      "0cf77b72650b7373e7b6f8ffae7187d7abf7f435",
-      "67fe3e30b02ef8d74d2e46357a34d51a04a26665",
-      "0d4e7a4a926566c5a0f2ca4095faf17f8abdb040",
-      "1720765f8f1bda78bcabd7484eac87adb6cc3e82",
-      "66d07ae77e9f1588d9dc23acb8da307eb29c15ae",
-      "c4ebee1f3f235853480d24dd070ff4d4083523e6",
-      "ecb43397cc35b0f980f4c60f40c9636df1f19e17",
-      "aea35b7bb4fd211963a5c61173412e3c127db0be",
-      "a35e29cf08f3d52a858d5eeaa2731928ef40552a",
-      "c1f5540216be35d4661bae6b87ddacc6046ba494",
-      "6ef98f311dcb075d4eef99a62f829bbbf3a2043c",
-      "ea98305afeead2a4d9826289f46b0ff42ca35280",
-      "15dc7ba3cd2dc573b20c8da05eb6eb6d95f2985a",
-      "88273d90193ea5fa17362417aab95ecc6ec5240f",
-      "e70a1763e76a47bb3e622b8db7c4938ab3c76d5e",
-      "38860ebcbdffe336a527a698815daccf66b7697c"
-    ],
-    "news.json": [
-      "d75180ecb87432bfc16e3b148cef639cc11c70fc"
+      "9bf5a0ce21256949a9b7227e2b3b1f8fd6973d01",
+      "e867f675d5cef1b723f1744b8ab60493e346e83e",
+      "50c064f5973894907c84441ca686cff0dd3e8e88",
+      "a85e0a7811cdb4a74ebb2624c1cbd30750de2bd5",
+      "40cf509e86253478beca232284b79a110de1b0f6",
+      "d3ecac8ee55eab12d41b96400ee54d2a618d1063",
+      "ac80de977a3a07b647de55d54761640f3b56d084",
+      "6e164bb903cdb36773b645bbbf954ff697de384c",
+      "b3acfbd3d7ffa473a76e02567d8a930673ca2382",
+      "4502e896ca241dead8355ffdc0ad8d48c1b7f26b",
+      "9bb80e5ac676a676b346e6917527648165c1a4a0",
+      "8b6bcdb55629b85b7c81e53f468729c7d2f2448e",
+      "e890b327ecc91930bb38d96eeb0e9a9e636baf9d",
+      "743de2ca287f137563df06dd1a12dd148563f020",
+      "ed03c90dffaf41b04aafa28e08981335029317e6",
+      "9e6e2686c5dc144634f409f2c38716902dc10c91",
+      "bb46b97ce9b60b9e5d39bcf2c934443a8e7d0161",
+      "0b9461d6a5cc9cafabb971c2cdb4bda9ff534dad"
     ]
   }
 }
