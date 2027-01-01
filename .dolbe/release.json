@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 35,
-    "Version": "0.1.30",
-    "Notes": "돌비의 놀이터 r35",
+    "Sequence": 36,
+    "Version": "0.1.31",
+    "Notes": "돌비의 놀이터 r36",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "8899e369e4eec7724a63e76e14cbbefb17bc8a62fe63157726d6b49ab2938de5",
-        "Size": 13814272
+        "SHA256": "4bb5b02b6a35112bd89d1893885d2efaf938e442aaf97ecc86bbc189f9138c47",
+        "Size": 13787648
       },
       {
         "Name": "loop.mp4",
@@ -45,24 +45,23 @@
   },
   "chunks": {
     "Client.exe": [
-      "9bf5a0ce21256949a9b7227e2b3b1f8fd6973d01",
-      "e867f675d5cef1b723f1744b8ab60493e346e83e",
-      "50c064f5973894907c84441ca686cff0dd3e8e88",
-      "a85e0a7811cdb4a74ebb2624c1cbd30750de2bd5",
-      "40cf509e86253478beca232284b79a110de1b0f6",
-      "d3ecac8ee55eab12d41b96400ee54d2a618d1063",
-      "ac80de977a3a07b647de55d54761640f3b56d084",
-      "6e164bb903cdb36773b645bbbf954ff697de384c",
-      "b3acfbd3d7ffa473a76e02567d8a930673ca2382",
-      "4502e896ca241dead8355ffdc0ad8d48c1b7f26b",
-      "9bb80e5ac676a676b346e6917527648165c1a4a0",
-      "8b6bcdb55629b85b7c81e53f468729c7d2f2448e",
-      "e890b327ecc91930bb38d96eeb0e9a9e636baf9d",
-      "743de2ca287f137563df06dd1a12dd148563f020",
-      "ed03c90dffaf41b04aafa28e08981335029317e6",
-      "9e6e2686c5dc144634f409f2c38716902dc10c91",
-      "bb46b97ce9b60b9e5d39bcf2c934443a8e7d0161",
-      "0b9461d6a5cc9cafabb971c2cdb4bda9ff534dad"
+      "90d8e7240fc0e49fefb870b3b77bb3f2c36040b7",
+      "d181828146ca36c6a67eda7eb298c06954ee0755",
+      "bd3dec581a0dbc1e7f08a784dd4ca7d43cce59e6",
+      "3d65a265c27754a769932205aa5d4e917f3515dd",
+      "05002e937aaa8b77dfd025565700961b44844c47",
+      "bee59ae6b0b460c57027f81475c6bb3aba29e057",
+      "16f3b15980401c5de44e01171176ace6365e8f44",
+      "24a92c67e5e0a8b3acd35a5890f5d00cf9e29843",
+      "189c4d6dc423627b9d95c296231912313e9b04c8",
+      "ef475cca10edcdc381c8a5541e02d6fe983c3b27",
+      "39228793107a51d582399a1c7f1f26b8e612e80e",
+      "f8672c7de90bfd75870ba5b4a1e615bd95a526e8",
+      "2735e83dd5fe5c5ddbf8e98e28dd3d8d029c171f",
+      "50c39301932891dbad06fcfd4615574a449a5769",
+      "e46dd2103b88b92fc7eabf283798cead88fe7ffa",
+      "e5593efffb3e6abbe54c901848558b8e635809a8",
+      "a76549256f28f0758a1a415070979387eb53178a"
     ]
   }
 }
