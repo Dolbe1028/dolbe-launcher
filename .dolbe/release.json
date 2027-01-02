@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 37,
-    "Version": "0.1.32",
-    "Notes": "돌비의 놀이터 r37",
+    "Sequence": 38,
+    "Version": "0.1.33",
+    "Notes": "돌비의 놀이터 r38",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "bd2d638d5ab318ac03abb4958188c6cd1b190be2b2db9e25352ca1af5f20269e",
-        "Size": 16719360
+        "SHA256": "ecd4d1647dd7dab52ab9a945b91e4ea80b7e8c0d883e585036a2d58fa5ff6338",
+        "Size": 16741888
       },
       {
         "Name": "loop.mp4",
@@ -45,31 +45,31 @@
   },
   "chunks": {
     "Client.exe": [
-      "b8adc1bc2c03a696d47002e096b35412f9dab482",
-      "30595b0b6d1a6f9963f1f52b554e2cc10395e711",
-      "799506399710afdcac6a94d29e96a045a8910e61",
-      "da0077aa376b235b41529485dc4814c8dc837770",
-      "f79e8b1b710f6796cbb2de511e2c2b9e8962c27c",
-      "2bc566fa01a4033cfaa28fbe845812b23324a309",
-      "ce11b70aa53a4cbef8a24462b9e42cda937ab130",
-      "3b2ec7673dc485a70f0fd9dd9b94478296b7ca2d",
-      "425141dd141ce8015d3303b06dbfd413a655ed84",
-      "2821c8d363d934f8833eb9a7b9a52ab9a8ff9e45",
-      "75edc399a1e47750c47dbf8536ed6398c92a509c",
-      "ddf4de29b6a8b0c33983ea038f28c748e92e0bd5",
-      "058c0d8163df98348a6bb7de74a56edf064a0688",
-      "d59a33961b45e94cbb3d9c08a635bc6f7eecfb99",
-      "ba7f28202920a9c4b599df40b231706196e5df45",
-      "4a2b5607c7cfcc149b210bc64eef2da39e1ef0cf",
-      "87bd429995b36de7d8dec23d1dc3d0660e50739e",
-      "b2f9b6046d1cc1b260e0a0932c6e7797b346c4d4",
-      "0b68e6fccd5b8fd1d2203cc5fec3b83962c2c116",
-      "753121e99d6a57c69fdf334f36de0134b6690310",
-      "eae61d16fa94b4c0a3b005c75207df4040ac957f",
-      "f5520284966413927cb20fafcd0e3d424d580697",
-      "3c2646b63bca6837466ea03e7825de9e2d27d74a",
-      "22ed1b191d1d3a7765da98360c5c4b71fb39ff16",
-      "35464484b5062801c80d3cc7dd0c95dc04e329b1"
+      "09095bc5134325d5c669815f92872942bea44113",
+      "c685ee667e1636aba42af12583624ba99474e403",
+      "bd4b658e570458b81d995bd2593d8116e6aa349d",
+      "e2ca75dc0c7e9cb50b3f193ab326c6c171817ebf",
+      "65b413e64f2bee15216f061db73fd354c6bd0f8d",
+      "c7abfa2665d7268466cf7f3f92531e43102309ef",
+      "abc857709d3be785d357315581bb9b9fc18ec2af",
+      "fdc7dbf0d9c4ca37ed5de0a689f043a017f82168",
+      "ed35638b59af6f7507b471dff48759caca707e5f",
+      "734a33e9729fb9ca3af758b64566f4e2d28ac9c9",
+      "ab32b068187a0d0143a924ea44389962ef2d1085",
+      "c5e022f044e90943161031e26fbed7142a78e4c6",
+      "b2cc1aa05060896de0f359954a9d48d6b32af647",
+      "57751c642d07bec6a91d0c7ac157ac12bd4c2adc",
+      "1c7db6d6f2325b6985b189dd32c38d98f1075525",
+      "fcc8ca35b69b45b09e7f38f80417369f3d1a4a66",
+      "1eb7e7bda29d2f3a33e182cb546a349704f647a6",
+      "abf3f047082ea280776cd1a138b0cad157c9d6e2",
+      "81d0aa810dee4f74157e0310f11d89b2d842d80d",
+      "c698aa784336b9824b819bc3863e1383b863f046",
+      "cd9648fbed650da8f2cb3632f07c80e279795630",
+      "301cedf25d0e236bfef0c34f19c5bdaacebba13f",
+      "c4e80bea2079d47c6824c6227bef8152675ad04f",
+      "53db6f493d9306427c34157cd007432df6eec8ca",
+      "238fb82b2199555708cbf535fcf0e9adbafc34cb"
     ]
   }
 }
