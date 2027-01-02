@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 41,
-    "Version": "0.1.36",
-    "Notes": "## 주민들의 주간 의뢰\n마을 주민 22명에게 새로운 의뢰가 생겼어요. `/의뢰`에서 주민의 위치와 보상을 확인하고 직접 찾아가 수락하세요. 매주 목요일 오전 4시에 다시 도전할 수 있어요.\n\n주간 의뢰와 양털모자 연계를 구분해 볼 수 있도록 상점과 같은 형식으로 의뢰창을 정리했어요.",
+    "Sequence": 42,
+    "Version": "0.1.37",
+    "Notes": "주민 대화와 의뢰 화면에서 버튼을 눌러도 마우스 포인터가 원래 자리에 머물도록 고쳤어요.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "755226a5d084335a983e523157e8dbc1bd91bd89d530f74c3d6d251b56b07b4d",
-        "Size": 17011712
+        "SHA256": "ac5a1c847ad90d6fc1023d42e8ec3004fed8a064f0184f4dc197ca7b27b89c72",
+        "Size": 17012224
       },
       {
         "Name": "loop.mp4",
@@ -38,42 +38,42 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "8c427945bccbe884f12b42051fdf102b61bc0634cf4bd57cc6a2f5185eb78017",
-        "Size": 315
+        "SHA256": "cd0f350991afc8f9df9d6d8ddb97f0a34d81f9e9b2050ae959bc6cd5e85a797e",
+        "Size": 211
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "3e4d8e7cf4c557fd5fa23e12cf046a72f9e9d1c6",
-      "1ec1979fcf807dd6cc54eab44de5212860314a5f",
-      "ee6944db9f8abe005d9bd8f43665c2b5ae430f01",
-      "af14c64c295e706c4a3937e22896911464b758ea",
-      "ae749b5a808918e09aa36179517c5b4cc791a6e7",
-      "93be9ce317b01eb4ee6378c7fa6b36408a1023c6",
-      "caa1d32f09d5570791e2e39e5ccf2f7370f716f8",
-      "289d3a3fdce8df35303f6f57db5aff6b9180d1fc",
-      "7b3a8b424a8b206cad4073413c0a644bfa3c97b1",
-      "59f9e1d2413e686e6797712913a2aa5045e4049f",
-      "2ec0ffee45beda70fce01f8925fdcfff13642477",
-      "1912981e0ebec68c980b3f2749b02d39f0b13c7f",
-      "687a332ef1570997fa97936cbf85a95b0249900a",
-      "40fb4c30d9f41a732c8a6d6a6258b3539c6f74c7",
-      "3419f398d8491315542d47790b14fd5294b7edfd",
-      "0cfd1c9e37748f611b123094285a0f507da92ef5",
-      "fa54c4f75ae8397ceed62335939150a03b5a3799",
-      "35cf2c06089fdf33f1ea7a85ea0301bdb992c38f",
-      "f70e4ffd1fa510bcd4258a7af191aa6cd9f4abd8",
-      "a7e998488791203b8385f3edfcf86c4562464640",
-      "131cc9231c0abef3d71898f5226927f7264c6c23",
-      "3053dd9e5073c58c4af15b5bdc1f30975680c67c",
-      "ecca4a030d121e9c450aaffa203bda74fc30541b",
-      "81bf2d92fd075f0a59ac929b48aff4d418e90346",
-      "a945f36209bed67aea9b80f83488fcc478042b55",
-      "33fde7abd3540a3308ba49bd52b38dd4a6eadfed"
+      "378797c5c4852d19796f1afee6215377f8627f85",
+      "b7179818468c881530e0ae0513367e7b8880e421",
+      "1fa6450016083e3f94d2ce894fc65ff799a86796",
+      "3dddc771844bd70b3500b2d5cc94d99b8fb70877",
+      "da906cda92c5117b609bc87daea8a39c7b07f578",
+      "04b38e9dcbf0ffb074f421a2438748807c52e7e0",
+      "c6c823529e4befb96124963ee9b8063a2fd0c0de",
+      "f27d691efb46205c1f4c25c32940a205745a4ce0",
+      "2d97e9be6a73f9c76f5c9453d4da7e6861daa126",
+      "6c72add166a15b96bb5b0b03cd718dba3a5181e8",
+      "8a3c1e2e2fc4d71d99d71a8061f08fe0017244ee",
+      "8301fe16b781994feae7513953cf5668338b642b",
+      "71c55dea92c708dde18a93d49901150fbbe26f96",
+      "437aeca1f51d5dfc2d43473ead176e1d1e2ad16f",
+      "772a9ef4962c1590c0832d911a19223a0c867064",
+      "36fc2ec7836023dcd22d825433af3b94950b8118",
+      "75d9943490db5dcded146b4b64a666dbbe65df7c",
+      "3ceaf0349a07abec5e8a9e9350034850aa47cb25",
+      "d0ed433b83c0642779a6d69b9493ad4b30f29ed9",
+      "8d0a7c60b025838bd1e747c57c0c05108db39cf2",
+      "cc672da79321cf9ef2dccb80bd359dc0428e7faa",
+      "1dc68c70e367aefb19e8d0e6685519550033d3b1",
+      "ffc5c0cf9e9f17bb6ca100731d57e1d415824306",
+      "8efe2a7f69c5d7985ef3700d0186e9f59ec7a27b",
+      "32d8a220fe529b04fc72d51451cda6287140a0c6",
+      "45636bdfffe89f1acc4e3d9e0bc77d467760a746"
     ],
     "news.json": [
-      "fdff733ed97cbfd0cc2f93cb3a11d80c6643400a"
+      "deb7388968f8f9cea509823a5454573f5993702b"
     ]
   }
 }
