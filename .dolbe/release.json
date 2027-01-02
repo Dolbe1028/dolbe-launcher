@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 38,
-    "Version": "0.1.33",
-    "Notes": "돌비의 놀이터 r38",
+    "Sequence": 39,
+    "Version": "0.1.34",
+    "Notes": "## 🐑 양의 해가 밝았습니다\n광장 어디선가 걸음마다 작은 방울 소리가 들려요. 소리가 나는 쪽을 따라가 누군가에게 말을 걸어 보세요. 마을 사람들의 부탁을 하나씩 들어주다 보면, 올겨울을 함께할 특별한 아이템을 받을 수 있어요.\n\n의뢰창에서 **수락**을 누른 뒤 직접 한 일부터 기록돼요. 필요한 재료와 다음에 만날 주민은 `/의뢰`에서 확인할 수 있어요. 의뢰 재료 일부는 이제 상점에서 구매할 수 없어요.\n\n## 🗺️ 다시 펼쳐도 남아 있는 지도\n전체 지도에 다녀온 곳을 저장하고, 주변은 서버 지형으로 채워요. 실내나 지하에 들어가도 지상 기록이 남아요. 지하에서는 **C**로 지상과 지하를 전환할 수 있어요.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "ecd4d1647dd7dab52ab9a945b91e4ea80b7e8c0d883e585036a2d58fa5ff6338",
-        "Size": 16741888
+        "SHA256": "28c9cbf162b3ab681f768cf59c68275d6692a0b96c59528d4e11cbbc4a8d0f42",
+        "Size": 16975872
       },
       {
         "Name": "loop.mp4",
@@ -38,38 +38,42 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "1f6983fbc5d86da2238c79bb40018a37e6ca1c61033f3c7650b068e4d4d8c224",
-        "Size": 268
+        "SHA256": "9a1ee1023612f67f63723996f0415aa5ecb636d9f8f460bb7b2bab01d7745b56",
+        "Size": 334
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "09095bc5134325d5c669815f92872942bea44113",
-      "c685ee667e1636aba42af12583624ba99474e403",
-      "bd4b658e570458b81d995bd2593d8116e6aa349d",
-      "e2ca75dc0c7e9cb50b3f193ab326c6c171817ebf",
-      "65b413e64f2bee15216f061db73fd354c6bd0f8d",
-      "c7abfa2665d7268466cf7f3f92531e43102309ef",
-      "abc857709d3be785d357315581bb9b9fc18ec2af",
-      "fdc7dbf0d9c4ca37ed5de0a689f043a017f82168",
-      "ed35638b59af6f7507b471dff48759caca707e5f",
-      "734a33e9729fb9ca3af758b64566f4e2d28ac9c9",
-      "ab32b068187a0d0143a924ea44389962ef2d1085",
-      "c5e022f044e90943161031e26fbed7142a78e4c6",
-      "b2cc1aa05060896de0f359954a9d48d6b32af647",
-      "57751c642d07bec6a91d0c7ac157ac12bd4c2adc",
-      "1c7db6d6f2325b6985b189dd32c38d98f1075525",
-      "fcc8ca35b69b45b09e7f38f80417369f3d1a4a66",
-      "1eb7e7bda29d2f3a33e182cb546a349704f647a6",
-      "abf3f047082ea280776cd1a138b0cad157c9d6e2",
-      "81d0aa810dee4f74157e0310f11d89b2d842d80d",
-      "c698aa784336b9824b819bc3863e1383b863f046",
-      "cd9648fbed650da8f2cb3632f07c80e279795630",
-      "301cedf25d0e236bfef0c34f19c5bdaacebba13f",
-      "c4e80bea2079d47c6824c6227bef8152675ad04f",
-      "53db6f493d9306427c34157cd007432df6eec8ca",
-      "238fb82b2199555708cbf535fcf0e9adbafc34cb"
+      "7d8b038e333a7bda4d1477098fa28edf56711131",
+      "da0a7a5a3c37e21a45ad10d786a8c5753e154731",
+      "151d26bc6ac111ac43262362812a7371fc306ce6",
+      "14d4792102d695c85a591fa973e2bf598fc75caf",
+      "f28f216311d93b4f5855c42836e210fbfd84fd60",
+      "ac3d8f3d0698cc867f04199a41245c2a1fb8a21c",
+      "a35d9c6d11ecd9cea6cc694522a6f813daccf695",
+      "2a9672d66e4bc6eeba6d503bd74a9ebe2d35236f",
+      "65febca0342fc77508779fafcfbf3f1a75207b5c",
+      "6a72be28d5e6a175fe0ad2c8cba32a7c75d481f8",
+      "6e7a2bed14485ebdc2d957e49c37fa61475a2739",
+      "c7867e5e63fede19e4118c2840c68106c15bbac0",
+      "dbfd81b8292cbc507451d3248848a112d935bf01",
+      "12535461256f5f2cc018ceb811683124451153be",
+      "c257745d22ecac583cc40b8ac08bd9440b35cb36",
+      "85fe012f36e8f49b43905ab52a662d4bdf75ff26",
+      "c9f4a14856ac2996881cccbcec06fed3a761a8c0",
+      "2ef5a262fad0a3216f7815584d5fa78cade5b2ab",
+      "0e1d2a07b3606a857a3f36c9686bf0b3d89b222d",
+      "1e7bc3ba713ea914b4aae9c42f5eb753bff9cc70",
+      "a013af90dd6f5fa4f790ef81774c04a59d5f53ae",
+      "ab4984d5353716b163876a538aa5bdf2c704c223",
+      "728b7eeeffed9dd55a19f486c2b36b00ce0fc84c",
+      "1b8a56fb2d734a5b8fe20c3434aa3faa4669bc12",
+      "0965a44335cbf586c96332cb6763de3294e56fae",
+      "f442c2f721c9d108717bfbb5fedd86a48590bfd6"
+    ],
+    "news.json": [
+      "20ce2ef88ddb0138f12a97bff03e17fe994fd478"
     ]
   }
 }
