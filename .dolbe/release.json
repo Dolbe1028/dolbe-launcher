@@ -1,8 +1,8 @@
 {
   "release": {
-    "Sequence": 39,
-    "Version": "0.1.34",
-    "Notes": "## 🐑 양의 해가 밝았습니다\n광장 어디선가 걸음마다 작은 방울 소리가 들려요. 소리가 나는 쪽을 따라가 누군가에게 말을 걸어 보세요. 마을 사람들의 부탁을 하나씩 들어주다 보면, 올겨울을 함께할 특별한 아이템을 받을 수 있어요.\n\n의뢰창에서 **수락**을 누른 뒤 직접 한 일부터 기록돼요. 필요한 재료와 다음에 만날 주민은 `/의뢰`에서 확인할 수 있어요. 의뢰 재료 일부는 이제 상점에서 구매할 수 없어요.\n\n## 🗺️ 다시 펼쳐도 남아 있는 지도\n전체 지도에 다녀온 곳을 저장하고, 주변은 서버 지형으로 채워요. 실내나 지하에 들어가도 지상 기록이 남아요. 지하에서는 **C**로 지상과 지하를 전환할 수 있어요.",
+    "Sequence": 40,
+    "Version": "0.1.35",
+    "Notes": "## 의뢰 수첩 안내\n수락 전에는 찾아갈 주민과 위치를 알려 드려요. 주민에게 말을 걸어 **수락**을 누르면 작업 횟수가 올라가요. `/의뢰`에서 진행 횟수와 제출 재료를 따로 확인하세요. 양털은 가위로 한 번 깎을 때마다 1회씩 기록돼요.\n\n## 더 포근한 양 모자\n챙을 내려 이마와 귀를 감싸고, 양털을 더 도톰하게 다듬었어요. 이미 갖고 있는 모자에도 적용돼요. 커스텀 아이템에 잘못 뜨던 음반 설명도 정리했어요.\n\n## 한글 입력\n채팅과 상점 검색에서 양쪽 Shift로 ㄲ·ㄸ·ㅃ·ㅆ·ㅉ과 ㅒ·ㅖ를 입력할 수 있도록 고쳤어요.\n\n## 상점 이용\n의뢰 도입 때 구매가 제한됐던 재료 35종을 다시 살 수 있어요. 구매한 재료도 제출할 수 있지만, 채광이나 털 깎기 같은 작업은 수락 후 직접 해야 해요.",
     "Mandatory": false,
     "Server": {
       "LinkAPI": "https://dolbe-relay.note1028.workers.dev",
@@ -18,8 +18,8 @@
     "Files": [
       {
         "Name": "Client.exe",
-        "SHA256": "28c9cbf162b3ab681f768cf59c68275d6692a0b96c59528d4e11cbbc4a8d0f42",
-        "Size": 16975872
+        "SHA256": "49b3f81b73823b23d6bd5b8f55ebf664626444df94a423f4ca2eec10703a6a51",
+        "Size": 16987648
       },
       {
         "Name": "loop.mp4",
@@ -38,42 +38,42 @@
       },
       {
         "Name": "news.json",
-        "SHA256": "9a1ee1023612f67f63723996f0415aa5ecb636d9f8f460bb7b2bab01d7745b56",
-        "Size": 334
+        "SHA256": "59fb1577fb01e9baf0784b5b05bb868ad2cbf012834b09620851615ae94f9231",
+        "Size": 359
       }
     ]
   },
   "chunks": {
     "Client.exe": [
-      "7d8b038e333a7bda4d1477098fa28edf56711131",
-      "da0a7a5a3c37e21a45ad10d786a8c5753e154731",
-      "151d26bc6ac111ac43262362812a7371fc306ce6",
-      "14d4792102d695c85a591fa973e2bf598fc75caf",
-      "f28f216311d93b4f5855c42836e210fbfd84fd60",
-      "ac3d8f3d0698cc867f04199a41245c2a1fb8a21c",
-      "a35d9c6d11ecd9cea6cc694522a6f813daccf695",
-      "2a9672d66e4bc6eeba6d503bd74a9ebe2d35236f",
-      "65febca0342fc77508779fafcfbf3f1a75207b5c",
-      "6a72be28d5e6a175fe0ad2c8cba32a7c75d481f8",
-      "6e7a2bed14485ebdc2d957e49c37fa61475a2739",
-      "c7867e5e63fede19e4118c2840c68106c15bbac0",
-      "dbfd81b8292cbc507451d3248848a112d935bf01",
-      "12535461256f5f2cc018ceb811683124451153be",
-      "c257745d22ecac583cc40b8ac08bd9440b35cb36",
-      "85fe012f36e8f49b43905ab52a662d4bdf75ff26",
-      "c9f4a14856ac2996881cccbcec06fed3a761a8c0",
-      "2ef5a262fad0a3216f7815584d5fa78cade5b2ab",
-      "0e1d2a07b3606a857a3f36c9686bf0b3d89b222d",
-      "1e7bc3ba713ea914b4aae9c42f5eb753bff9cc70",
-      "a013af90dd6f5fa4f790ef81774c04a59d5f53ae",
-      "ab4984d5353716b163876a538aa5bdf2c704c223",
-      "728b7eeeffed9dd55a19f486c2b36b00ce0fc84c",
-      "1b8a56fb2d734a5b8fe20c3434aa3faa4669bc12",
-      "0965a44335cbf586c96332cb6763de3294e56fae",
-      "f442c2f721c9d108717bfbb5fedd86a48590bfd6"
+      "b9a0d824bf02fa93345d91064fc91adc8cb18692",
+      "5920d466fa8bb2c60b0d3c7a6ea89c964274d4ca",
+      "cea4efc78908dcd0d5b15c11879b8a6b493cb7e3",
+      "63778e204b92667f547b5be3b3f22907cf06edfe",
+      "43e2becc32238d44fc942bec73f51697293879e2",
+      "f77b82a942fb471049fc9a931d0e55aebba3bfc1",
+      "16da321da49373a5d52dace6c2036d815b5bfa31",
+      "1f065e73201e1e813e8769e85ad7c4845f998e09",
+      "9cf38cbeb67fa2d1655a6655e1436d39a06b9949",
+      "cefb54a63dab2fec96a27d2528fc7b343686741c",
+      "3a9c9a7fb6854fc6afd39a53a55222f2ee38747f",
+      "78a219b47f24defe22089b46587f1b1c38f23bd8",
+      "217e166f12a6474246dd7ff471cd91baa5cf250e",
+      "9c8938c15105df3d30733ac443f4235bfb142452",
+      "15d786604fe680a99dcf9047244f387ef26e5112",
+      "eac17e26bb7296d79fb0880fdab10faa89cc26a0",
+      "7c629b868c07cb1f9d31fb46a58b07cb1b8b7536",
+      "5d7999d8bf39495b5b797e85a3b8227ca00ff508",
+      "a41bfcd280515c8eb7c19e0448c6949e72ea88f8",
+      "afdebc014d1f7bd3da6027b65e3bbfe3614c7f2f",
+      "ec69ddf1d4971bc6f17d1bd39288b4066c4bf8bd",
+      "2063bc00cf1614a3959595ed8631524295694a6d",
+      "4c4122097e07c1c26ef3128cd6e463c9a1811975",
+      "60bb99beae6608454f784d5eb8735112a67b73b7",
+      "6981c286b517c01f70c831499acaf8ac0d7adfc4",
+      "7bdbcee542b286a767dcbb4dfdd58e8e09bec095"
     ],
     "news.json": [
-      "20ce2ef88ddb0138f12a97bff03e17fe994fd478"
+      "b7dc198702a9490052a71932e8f87cfc2b87ff50"
     ]
   }
 }
